@@ -1,0 +1,2344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<meta name="description" content="The Detailing Mafia — Preet Vihar, East Delhi. Paint Protection Film (PPF), Ceramic & Graphene Coating, Paint Correction, Deep Interior Cleaning and Snow Foam Wash. Transparent INR pricing, live price estimator and WhatsApp booking." />
+<meta name="theme-color" content="#1e3a8a" />
+<title>The Detailing Mafia — Preet Vihar | PPF & Detailing Studio</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          navy: '#1e3a8a',
+          amber2: '#d97706'
+        },
+        fontFamily: {
+          sans: ['ui-sans-serif','system-ui','-apple-system','Segoe UI','Roboto','Helvetica Neue','Arial','sans-serif']
+        }
+      }
+    }
+  };
+</script>
+
+<style>
+  :root { --navy:#1e3a8a; --amber:#d97706; }
+  html { scroll-behavior: smooth; }
+  body { overflow-x: hidden; background:#f8fafc; color:#0f172a; }
+  canvas { touch-action: none; display:block; -webkit-user-select: none; user-select: none; }
+  .no-scrollbar::-webkit-scrollbar { display:none; }
+  .no-scrollbar { -ms-overflow-style:none; scrollbar-width:none; }
+  .lang-btn { transition: background-color .18s ease, color .18s ease; }
+  .lang-btn.active { background:#1e3a8a; color:#fff; }
+  .lang-btn:not(.active):hover { background:#e2e8f0; }
+  .card-hover { transition: transform .2s ease, box-shadow .2s ease; }
+  .card-hover:hover { transform: translateY(-3px); box-shadow: 0 14px 34px -14px rgba(15,23,42,.28); }
+  .drag-surface { touch-action: none; -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .card-hover { transition: none; }
+  }
+  .snap-x-strip { scroll-snap-type: x mandatory; }
+  .snap-x-strip > * { scroll-snap-align: start; }
+</style>
+</head>
+
+<body class="antialiased bg-[#f8fafc] text-[#0f172a]">
+
+<!-- ============================= NAVBAR ============================= -->
+<header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-[#e2e8f0]">
+  <div class="max-w-6xl mx-auto px-3 sm:px-6">
+    <div class="flex items-center justify-between gap-2 h-16 flex-nowrap">
+
+      <!-- Logo -->
+      <a href="#top" class="flex items-center gap-2 shrink-0 whitespace-nowrap">
+        <span class="w-9 h-9 rounded-xl bg-[#1e3a8a] text-white grid place-items-center font-extrabold text-[13px] shrink-0 whitespace-nowrap">DM</span>
+        <span class="hidden sm:block leading-tight">
+          <span class="block text-[13px] font-extrabold text-[#0f172a] whitespace-nowrap" id="brandName">Studio</span>
+          <span class="block text-[10px] font-medium text-slate-500 whitespace-nowrap" data-i18n="brand.sub">PPF &amp; Detailing Studio</span>
+        </span>
+      </a>
+
+      <!-- Desktop nav -->
+      <nav class="hidden lg:flex items-center gap-6 text-[13px] font-semibold text-slate-600 shrink-0">
+        <a href="#services" class="hover:text-[#1e3a8a] whitespace-nowrap shrink-0" data-i18n="nav.services">Services</a>
+        <a href="#demos" class="hover:text-[#1e3a8a] whitespace-nowrap shrink-0" data-i18n="nav.demos">Live Demos</a>
+        <a href="#pricing" class="hover:text-[#1e3a8a] whitespace-nowrap shrink-0" data-i18n="nav.pricing">Packages</a>
+        <a href="#estimator" class="hover:text-[#1e3a8a] whitespace-nowrap shrink-0" data-i18n="nav.estimator">Estimator</a>
+        <a href="#reviews" class="hover:text-[#1e3a8a] whitespace-nowrap shrink-0" data-i18n="nav.reviews">Reviews</a>
+        <a href="#visit" class="hover:text-[#1e3a8a] whitespace-nowrap shrink-0" data-i18n="nav.visit">Visit Us</a>
+      </nav>
+
+      <!-- Right cluster: lang toggle + menu + WhatsApp CTA -->
+      <div class="flex items-center gap-1 sm:gap-2 shrink-0 flex-nowrap">
+        <div class="flex items-center rounded-lg border border-[#e2e8f0] bg-slate-50 p-0.5 shrink-0 whitespace-nowrap">
+          <button type="button" data-lang="en" class="lang-btn active rounded-md px-2 py-1 text-[11px] font-bold text-slate-700 whitespace-nowrap shrink-0">EN</button>
+          <button type="button" data-lang="hi" class="lang-btn rounded-md px-2 py-1 text-[11px] font-bold text-slate-700 whitespace-nowrap shrink-0">हिं</button>
+        </div>
+
+        <button type="button" id="menuBtn" aria-label="Open menu" aria-expanded="false"
+          class="lg:hidden w-8 h-8 grid place-items-center rounded-lg border border-[#e2e8f0] text-slate-700 shrink-0 whitespace-nowrap">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+
+        <a id="navWa" href="#" target="_blank" rel="noopener" aria-label="WhatsApp quote"
+          class="whitespace-nowrap shrink-0 inline-flex items-center gap-1.5 rounded-lg bg-[#1e3a8a] hover:bg-[#172e6d] px-2 sm:px-3.5 py-2 text-[11px] sm:text-[13px] font-bold text-white shadow-sm transition">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="shrink-0"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.05-.52-.099-.148-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0 0 20.464 3.488"/></svg>
+          <span class="hidden min-[400px]:inline" data-i18n="nav.cta">WhatsApp Quote</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile menu -->
+  <div id="mobileMenu" class="hidden lg:hidden border-t border-[#e2e8f0] bg-white">
+    <div class="max-w-6xl mx-auto px-4 py-3 grid grid-cols-2 gap-2 text-[13px] font-semibold text-slate-700">
+      <a href="#services" class="rounded-lg px-3 py-2 bg-slate-50 hover:bg-slate-100 whitespace-nowrap" data-i18n="nav.services">Services</a>
+      <a href="#demos" class="rounded-lg px-3 py-2 bg-slate-50 hover:bg-slate-100 whitespace-nowrap" data-i18n="nav.demos">Live Demos</a>
+      <a href="#pricing" class="rounded-lg px-3 py-2 bg-slate-50 hover:bg-slate-100 whitespace-nowrap" data-i18n="nav.pricing">Packages</a>
+      <a href="#estimator" class="rounded-lg px-3 py-2 bg-slate-50 hover:bg-slate-100 whitespace-nowrap" data-i18n="nav.estimator">Estimator</a>
+      <a href="#reviews" class="rounded-lg px-3 py-2 bg-slate-50 hover:bg-slate-100 whitespace-nowrap" data-i18n="nav.reviews">Reviews</a>
+      <a href="#visit" class="rounded-lg px-3 py-2 bg-slate-50 hover:bg-slate-100 whitespace-nowrap" data-i18n="nav.visit">Visit Us</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============================= HERO ============================= -->
+<section class="relative overflow-hidden bg-gradient-to-b from-white via-[#f8fafc] to-[#f1f5f9]">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 pt-10 pb-12 sm:pt-16 sm:pb-20">
+    <div class="grid lg:grid-cols-2 gap-10 items-center">
+
+      <div>
+        <span class="inline-flex items-center gap-2 rounded-full border border-[#e2e8f0] bg-white px-3 py-1.5 text-[11px] sm:text-xs font-bold text-slate-600 shadow-sm">
+          <span class="w-2 h-2 rounded-full bg-emerald-500 shrink-0"></span>
+          <span class="whitespace-nowrap" data-i18n="hero.badge">Preet Vihar, East Delhi · Open All 7 Days</span>
+        </span>
+
+        <h1 class="mt-5 text-3xl sm:text-4xl lg:text-[42px] font-extrabold leading-[1.15] tracking-tight text-[#0f172a]" data-i18n="hero.title">
+          Give your car the showroom finish it deserves
+        </h1>
+
+        <p class="mt-4 text-[15px] sm:text-base leading-relaxed text-slate-600 max-w-xl" data-i18n="hero.sub">
+          Paint protection film, ceramic &amp; graphene coating, paint correction and deep interior cleaning — done by trained hands in Preet Vihar, Delhi.
+        </p>
+
+        <div class="mt-7 flex flex-col sm:flex-row gap-3">
+          <a id="heroWa" href="#" target="_blank" rel="noopener"
+            class="whitespace-nowrap shrink-0 inline-flex items-center justify-center gap-2 rounded-xl bg-[#1e3a8a] hover:bg-[#172e6d] px-5 py-3.5 text-sm font-bold text-white shadow-lg shadow-[#1e3a8a]/20 transition">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="shrink-0"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.05-.52-.099-.148-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0 0 20.464 3.488"/></svg>
+            <span data-i18n="hero.cta1">Get a Free Quote on WhatsApp</span>
+          </a>
+          <a href="#demos"
+            class="whitespace-nowrap shrink-0 inline-flex items-center justify-center gap-2 rounded-xl border-2 border-[#e2e8f0] bg-white hover:border-[#1e3a8a] hover:text-[#1e3a8a] px-5 py-3.5 text-sm font-bold text-slate-700 transition">
+            <span data-i18n="hero.cta2">See Live Demos</span>
+            <span aria-hidden="true">↓</span>
+          </a>
+        </div>
+
+        <div class="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-slate-600">
+          <span class="inline-flex items-center gap-1.5 whitespace-nowrap shrink-0">
+            <span class="text-[#d97706] text-base leading-none">★★★★★</span>
+            <strong class="text-[#0f172a]" id="heroRating">4.5</strong>
+            <span data-i18n="hero.onGoogle">on Google</span>
+          </span>
+          <span class="w-px h-4 bg-[#e2e8f0] hidden sm:block"></span>
+          <span class="whitespace-nowrap shrink-0"><strong class="text-[#0f172a]" id="heroReviews">511+</strong> <span data-i18n="hero.reviews">verified reviews</span></span>
+          <span class="w-px h-4 bg-[#e2e8f0] hidden sm:block"></span>
+          <span class="whitespace-nowrap shrink-0" data-i18n="hero.warranty">Up to 10-year PPF warranty</span>
+        </div>
+      </div>
+
+      <div class="relative">
+        <div class="rounded-3xl border border-[#e2e8f0] bg-white p-4 sm:p-6 shadow-xl shadow-slate-200/60">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400" data-i18n="hero.preview">Studio Preview</span>
+            <span class="inline-flex items-center gap-1.5 rounded-full bg-amber-50 border border-amber-200 px-2.5 py-1 text-[10px] font-bold text-[#d97706] whitespace-nowrap shrink-0">
+              <span class="w-1.5 h-1.5 rounded-full bg-[#d97706]"></span>
+              <span data-i18n="hero.live">Live</span>
+            </span>
+          </div>
+          <div id="heroCarArt" class="w-full"></div>
+          <div class="mt-3 grid grid-cols-3 gap-2 text-center">
+            <div class="rounded-xl bg-[#f8fafc] border border-[#e2e8f0] py-2">
+              <div class="text-[10px] font-semibold text-slate-500 whitespace-nowrap" data-i18n="hero.mini1">PPF</div>
+              <div class="text-[11px] font-extrabold text-[#1e3a8a] whitespace-nowrap">5–10 Yr</div>
+            </div>
+            <div class="rounded-xl bg-[#f8fafc] border border-[#e2e8f0] py-2">
+              <div class="text-[10px] font-semibold text-slate-500 whitespace-nowrap" data-i18n="hero.mini2">Coating</div>
+              <div class="text-[11px] font-extrabold text-[#1e3a8a] whitespace-nowrap">3–5 Yr</div>
+            </div>
+            <div class="rounded-xl bg-[#f8fafc] border border-[#e2e8f0] py-2">
+              <div class="text-[10px] font-semibold text-slate-500 whitespace-nowrap" data-i18n="hero.mini3">Warranty</div>
+              <div class="text-[11px] font-extrabold text-[#1e3a8a] whitespace-nowrap" data-i18n="hero.mini3v">On Paper</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================= SERVICES ============================= -->
+<section id="services" class="scroll-mt-20 py-14 sm:py-20 bg-white border-y border-[#e2e8f0]">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="max-w-2xl">
+      <span class="text-[11px] font-extrabold uppercase tracking-[0.14em] text-[#d97706]" data-i18n="services.kicker">Our Services</span>
+      <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold tracking-tight text-[#0f172a]" data-i18n="services.title">What we do — in simple words</h2>
+      <p class="mt-3 text-[15px] leading-relaxed text-slate-600" data-i18n="services.sub">
+        No confusing jargon. Here is exactly what each service does, who it is for, and how long it lasts.
+      </p>
+    </div>
+    <div id="servicesGrid" class="mt-9 grid gap-5 sm:grid-cols-2 lg:grid-cols-3"></div>
+  </div>
+</section>
+
+<!-- ============================= DEMOS ============================= -->
+<section id="demos" class="scroll-mt-20 py-14 sm:py-20 bg-[#f8fafc]">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="max-w-2xl">
+      <span class="text-[11px] font-extrabold uppercase tracking-[0.14em] text-[#d97706]" data-i18n="demos.kicker">Interactive</span>
+      <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold tracking-tight text-[#0f172a]" data-i18n="demo.title">Try it yourself — live demos</h2>
+      <p class="mt-3 text-[15px] leading-relaxed text-slate-600" data-i18n="demo.sub">
+        Real physics, drawn live in your browser. No videos, no tricks.
+      </p>
+    </div>
+
+    <div class="mt-9 grid gap-6 lg:grid-cols-2">
+
+      <!-- DEMO A -->
+      <div class="rounded-2xl border border-[#e2e8f0] bg-white p-4 sm:p-6 shadow-sm">
+        <div class="flex items-start justify-between gap-3">
+          <div>
+            <h3 class="text-base font-extrabold text-[#0f172a]" data-i18n="demo.a.title">Self-Healing PPF</h3>
+            <p class="mt-1 text-[13px] text-slate-600" data-i18n="demo.a.desc">Drag your finger on the paint to make scratches, then apply heat.</p>
+          </div>
+          <span class="shrink-0 whitespace-nowrap rounded-full bg-[#1e3a8a]/10 text-[#1e3a8a] px-2.5 py-1 text-[10px] font-extrabold">DEMO A</span>
+        </div>
+
+        <div class="mt-4 relative rounded-xl overflow-hidden ring-1 ring-[#e2e8f0]">
+          <canvas id="ppfCanvas" class="w-full h-[220px] sm:h-[260px] drag-surface" style="touch-action:none; cursor:crosshair;"></canvas>
+          <div class="pointer-events-none absolute left-3 bottom-3 text-[10px] font-semibold text-white/70" data-i18n="demo.a.hint">Drag here to scratch</div>
+        </div>
+
+        <div class="mt-4 flex flex-wrap gap-2">
+          <button type="button" id="ppfHeatBtn"
+            class="whitespace-nowrap shrink-0 inline-flex items-center gap-2 rounded-xl bg-[#d97706] hover:bg-[#b45309] px-4 py-2.5 text-[13px] font-bold text-white shadow-sm transition">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+            <span data-i18n="demo.a.btn">Apply Heat / Sunlight</span>
+          </button>
+          <button type="button" id="ppfResetBtn"
+            class="whitespace-nowrap shrink-0 rounded-xl border border-[#e2e8f0] bg-white hover:bg-slate-50 px-4 py-2.5 text-[13px] font-bold text-slate-700 transition">
+            <span data-i18n="demo.a.reset">Reset</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- DEMO B -->
+      <div class="rounded-2xl border border-[#e2e8f0] bg-white p-4 sm:p-6 shadow-sm">
+        <div class="flex items-start justify-between gap-3">
+          <div>
+            <h3 class="text-base font-extrabold text-[#0f172a]" data-i18n="demo.b.title">Water Beading — Coated vs Untreated</h3>
+            <p class="mt-1 text-[13px] text-slate-600" data-i18n="demo.b.desc">Spray water and mud on both panels and watch the difference.</p>
+          </div>
+          <span class="shrink-0 whitespace-nowrap rounded-full bg-[#1e3a8a]/10 text-[#1e3a8a] px-2.5 py-1 text-[10px] font-extrabold">DEMO B</span>
+        </div>
+
+        <div class="mt-4 grid grid-cols-2 gap-3">
+          <div>
+            <div class="text-[11px] font-bold text-slate-500 mb-1.5 text-center whitespace-nowrap" data-i18n="demo.b.left">Untreated Paint</div>
+            <div class="rounded-xl overflow-hidden ring-1 ring-[#e2e8f0]">
+              <canvas id="beadLeft" class="w-full h-[180px] sm:h-[210px]"></canvas>
+            </div>
+          </div>
+          <div>
+            <div class="text-[11px] font-bold text-[#1e3a8a] mb-1.5 text-center whitespace-nowrap" data-i18n="demo.b.right">Ceramic / Graphene Coated</div>
+            <div class="rounded-xl overflow-hidden ring-1 ring-[#1e3a8a]/25">
+              <canvas id="beadRight" class="w-full h-[180px] sm:h-[210px]"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-4 flex flex-wrap gap-2">
+          <button type="button" id="beadSprayBtn"
+            class="whitespace-nowrap shrink-0 inline-flex items-center gap-2 rounded-xl bg-[#1e3a8a] hover:bg-[#172e6d] px-4 py-2.5 text-[13px] font-bold text-white shadow-sm transition">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0"><path d="M12 22a7 7 0 0 0 7-7c0-4-7-13-7-13S5 11 5 15a7 7 0 0 0 7 7z"/></svg>
+            <span data-i18n="demo.b.btn">Spray Water &amp; Mud</span>
+          </button>
+          <button type="button" id="beadResetBtn"
+            class="whitespace-nowrap shrink-0 rounded-xl border border-[#e2e8f0] bg-white hover:bg-slate-50 px-4 py-2.5 text-[13px] font-bold text-slate-700 transition">
+            <span data-i18n="demo.a.reset">Reset</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- DEMO C -->
+      <div class="rounded-2xl border border-[#e2e8f0] bg-white p-4 sm:p-6 shadow-sm lg:col-span-2">
+        <div class="flex items-start justify-between gap-3">
+          <div>
+            <h3 class="text-base font-extrabold text-[#0f172a]" data-i18n="demo.c.title">Paint Correction — Before / After</h3>
+            <p class="mt-1 text-[13px] text-slate-600" data-i18n="demo.c.desc">Drag the slider to see swirl marks disappear.</p>
+          </div>
+          <span class="shrink-0 whitespace-nowrap rounded-full bg-[#1e3a8a]/10 text-[#1e3a8a] px-2.5 py-1 text-[10px] font-extrabold">DEMO C</span>
+        </div>
+
+        <div id="cmpWrap" class="mt-4 relative w-full h-[220px] sm:h-[280px] rounded-xl overflow-hidden ring-1 ring-[#e2e8f0] select-none drag-surface" style="touch-action:none; cursor:ew-resize;">
+          <canvas id="cmpAfter" class="absolute inset-0 w-full h-full" style="touch-action:none;"></canvas>
+          <div id="cmpBeforeLayer" class="absolute inset-0" style="clip-path: inset(0 50% 0 0);">
+            <canvas id="cmpBefore" class="block w-full h-full" style="touch-action:none;"></canvas>
+          </div>
+
+          <span class="pointer-events-none absolute left-3 top-3 rounded-md bg-slate-900/65 px-2 py-1 text-[10px] font-bold text-white whitespace-nowrap" data-i18n="demo.c.before">Before</span>
+          <span class="pointer-events-none absolute right-3 top-3 rounded-md bg-[#1e3a8a]/85 px-2 py-1 text-[10px] font-bold text-white whitespace-nowrap" data-i18n="demo.c.after">After</span>
+
+          <div id="cmpHandle" class="absolute top-0 bottom-0 w-[2px] bg-white shadow-[0_0_10px_rgba(0,0,0,0.4)] pointer-events-none" style="left:50%;">
+            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-white shadow-lg grid place-items-center">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1e3a8a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg>
+            </div>
+          </div>
+        </div>
+        <p class="mt-3 text-[11px] text-slate-500" data-i18n="demo.c.hint">Tip: drag anywhere on the image — works with touch too.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================= COMPARISON TABLE ============================= -->
+<section class="py-14 sm:py-20 bg-white border-y border-[#e2e8f0]">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="max-w-2xl">
+      <span class="text-[11px] font-extrabold uppercase tracking-[0.14em] text-[#d97706]" data-i18n="cmp.kicker">Quick Compare</span>
+      <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold tracking-tight text-[#0f172a]" data-i18n="cmp.title">PPF vs Ceramic / Graphene Coating</h2>
+      <p class="mt-3 text-[15px] leading-relaxed text-slate-600" data-i18n="cmp.sub">Not sure which one you need? Here is the honest difference.</p>
+    </div>
+
+    <div class="mt-7 overflow-x-auto w-full rounded-2xl border border-[#e2e8f0] shadow-sm">
+      <table class="min-w-[540px] w-full text-left text-[13px]">
+        <thead>
+          <tr class="bg-[#f8fafc] border-b border-[#e2e8f0]">
+            <th class="px-4 py-3.5 font-extrabold text-slate-500 whitespace-nowrap" data-i18n="cmp.col0">Feature</th>
+            <th class="px-4 py-3.5 font-extrabold text-[#1e3a8a] whitespace-nowrap">PPF</th>
+            <th class="px-4 py-3.5 font-extrabold text-[#1e3a8a] whitespace-nowrap" data-i18n="cmp.col2">Ceramic / Graphene</th>
+          </tr>
+        </thead>
+        <tbody id="cmpBody" class="divide-y divide-[#e2e8f0] text-slate-700"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= PRICING ============================= -->
+<section id="pricing" class="scroll-mt-20 py-14 sm:py-20 bg-[#f8fafc]">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="max-w-2xl">
+      <span class="text-[11px] font-extrabold uppercase tracking-[0.14em] text-[#d97706]" data-i18n="pricing.kicker">Transparent Pricing</span>
+      <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold tracking-tight text-[#0f172a]" data-i18n="pricing.title">Transparent ₹ packages</h2>
+      <p class="mt-3 text-[15px] leading-relaxed text-slate-600" data-i18n="pricing.sub">
+        Indicative starting prices for a mid-size hatchback / sedan. Final price depends on car size and paint condition.
+      </p>
+    </div>
+    <div id="packagesGrid" class="mt-9 grid gap-5 sm:grid-cols-2 lg:grid-cols-3"></div>
+    <p class="mt-6 text-[11px] text-slate-500" data-i18n="pricing.note">* Prices are indicative and exclusive of GST. Actual quote is shared after a free paint inspection at the studio.</p>
+  </div>
+</section>
+
+<!-- ============================= ESTIMATOR ============================= -->
+<section id="estimator" class="scroll-mt-20 py-14 sm:py-20 bg-white border-y border-[#e2e8f0]">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="max-w-2xl">
+      <span class="text-[11px] font-extrabold uppercase tracking-[0.14em] text-[#d97706]" data-i18n="est.kicker">Price Estimator</span>
+      <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold tracking-tight text-[#0f172a]" data-i18n="est.title">Car-wise live price estimator</h2>
+      <p class="mt-3 text-[15px] leading-relaxed text-slate-600" data-i18n="est.sub">Pick your car, pick a service, see your price instantly.</p>
+    </div>
+
+    <div class="mt-9 grid gap-6 lg:grid-cols-5">
+
+      <!-- Controls -->
+      <div class="lg:col-span-3 rounded-2xl border border-[#e2e8f0] bg-white p-5 sm:p-6 shadow-sm">
+        <div class="space-y-4">
+
+          <div>
+            <label for="carSelect" class="block text-[12px] font-extrabold uppercase tracking-wider text-slate-500 mb-1.5" data-i18n="est.car">Your Car</label>
+            <select id="carSelect"
+              class="w-full rounded-xl border border-[#e2e8f0] bg-[#f8fafc] px-3.5 py-3 text-[14px] font-semibold text-[#0f172a] outline-none focus:border-[#1e3a8a] focus:ring-2 focus:ring-[#1e3a8a]/15 transition"></select>
+          </div>
+
+          <div id="otherCarFields" class="hidden grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label for="otherModel" class="block text-[12px] font-extrabold uppercase tracking-wider text-slate-500 mb-1.5" data-i18n="est.model">Enter Car Model</label>
+              <input id="otherModel" type="text" maxlength="40"
+                class="w-full rounded-xl border border-[#e2e8f0] bg-[#f8fafc] px-3.5 py-3 text-[14px] font-semibold text-[#0f172a] outline-none focus:border-[#1e3a8a] focus:ring-2 focus:ring-[#1e3a8a]/15 transition"
+                data-i18n-ph="est.modelPh" placeholder="e.g. Scorpio-N / Virtus" />
+            </div>
+            <div>
+              <label for="otherBody" class="block text-[12px] font-extrabold uppercase tracking-wider text-slate-500 mb-1.5" data-i18n="est.body">Body Type</label>
+              <select id="otherBody"
+                class="w-full rounded-xl border border-[#e2e8f0] bg-[#f8fafc] px-3.5 py-3 text-[14px] font-semibold text-[#0f172a] outline-none focus:border-[#1e3a8a] focus:ring-2 focus:ring-[#1e3a8a]/15 transition"></select>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label for="serviceSelect" class="block text-[12px] font-extrabold uppercase tracking-wider text-slate-500 mb-1.5" data-i18n="est.service">Service</label>
+              <select id="serviceSelect"
+                class="w-full rounded-xl border border-[#e2e8f0] bg-[#f8fafc] px-3.5 py-3 text-[14px] font-semibold text-[#0f172a] outline-none focus:border-[#1e3a8a] focus:ring-2 focus:ring-[#1e3a8a]/15 transition"></select>
+            </div>
+            <div>
+              <label for="tierSelect" class="block text-[12px] font-extrabold uppercase tracking-wider text-slate-500 mb-1.5" data-i18n="est.tier">Finish / Tier</label>
+              <select id="tierSelect"
+                class="w-full rounded-xl border border-[#e2e8f0] bg-[#f8fafc] px-3.5 py-3 text-[14px] font-semibold text-[#0f172a] outline-none focus:border-[#1e3a8a] focus:ring-2 focus:ring-[#1e3a8a]/15 transition"></select>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Result -->
+      <div class="lg:col-span-2 rounded-2xl border border-[#1e3a8a]/20 bg-gradient-to-br from-[#1e3a8a] to-[#122255] p-5 sm:p-6 shadow-lg text-white flex flex-col">
+        <div id="estCarArt" class="w-full rounded-xl bg-white/5 ring-1 ring-white/10 p-2 mb-4"></div>
+
+        <div class="text-[11px] font-bold uppercase tracking-wider text-white/60" data-i18n="est.estimate">Your Estimated Price</div>
+        <div id="priceOut" class="mt-1 text-[30px] sm:text-[34px] font-extrabold leading-tight tracking-tight">₹—</div>
+        <div id="priceNote" class="mt-1.5 text-[12px] text-white/70 leading-relaxed">&nbsp;</div>
+
+        <a id="estWa" href="#" target="_blank" rel="noopener"
+          class="mt-5 inline-flex items-center justify-center gap-2 rounded-xl bg-[#d97706] hover:bg-[#b45309] px-4 py-3.5 text-[13px] font-extrabold text-white shadow-md transition whitespace-nowrap shrink-0">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="shrink-0"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.05-.52-.099-.148-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0 0 20.464 3.488"/></svg>
+          <span data-i18n="est.book">Book Free Paint Inspection on WhatsApp</span>
+        </a>
+        <p class="mt-3 text-[11px] text-white/50" data-i18n="est.note">Final quote after free paint inspection.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================= VIDEOS ============================= -->
+<section class="py-14 sm:py-20 bg-white">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="max-w-2xl">
+      <span class="text-[11px] font-extrabold uppercase tracking-[0.14em] text-[#d97706]" data-i18n="videos.kicker">Watch</span>
+      <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold tracking-tight text-[#0f172a]" data-i18n="videos.title">See the work in action</h2>
+      <p class="mt-3 text-[15px] leading-relaxed text-slate-600" data-i18n="videos.sub">Click any card to play. Videos load only when you tap — so the page stays fast.</p>
+    </div>
+    <div id="videoGrid" class="mt-9 grid gap-6 sm:grid-cols-2"></div>
+  </div>
+</section>
+
+<!-- ============================= REVIEWS ============================= -->
+<section id="reviews" class="scroll-mt-20 py-14 sm:py-20 bg-[#f8fafc] border-y border-[#e2e8f0]">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="flex flex-wrap items-end justify-between gap-4">
+      <div class="max-w-2xl">
+        <span class="text-[11px] font-extrabold uppercase tracking-[0.14em] text-[#d97706]" data-i18n="reviews.kicker">Reviews</span>
+        <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold tracking-tight text-[#0f172a]" data-i18n="reviews.title">What our customers say</h2>
+        <p class="mt-3 text-[15px] leading-relaxed text-slate-600" data-i18n="reviews.sub">Real Google reviews from our Preet Vihar studio.</p>
+      </div>
+      <div class="rounded-2xl border border-[#e2e8f0] bg-white px-4 py-3 shadow-sm shrink-0">
+        <div class="flex items-center gap-2">
+          <span class="text-[#d97706] text-lg leading-none">★★★★★</span>
+          <span class="text-lg font-extrabold text-[#0f172a]" id="revRating">4.5</span>
+        </div>
+        <div class="text-[11px] text-slate-500 whitespace-nowrap"><span id="revCount">511+</span> <span data-i18n="reviews.onGoogle">Google reviews</span></div>
+      </div>
+    </div>
+    <div id="reviewsGrid" class="mt-9 grid gap-5 sm:grid-cols-2 lg:grid-cols-4"></div>
+  </div>
+</section>
+
+<!-- ============================= VISIT / MAP ============================= -->
+<section id="visit" class="scroll-mt-20 py-14 sm:py-20 bg-white">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="max-w-2xl">
+      <span class="text-[11px] font-extrabold uppercase tracking-[0.14em] text-[#d97706]" data-i18n="visit.kicker">Find Us</span>
+      <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold tracking-tight text-[#0f172a]" data-i18n="visit.title">Visit our studio</h2>
+      <p class="mt-3 text-[15px] leading-relaxed text-slate-600" data-i18n="visit.sub">Walk in for a free paint inspection — no appointment needed.</p>
+    </div>
+
+    <div class="mt-9 grid gap-6 lg:grid-cols-2">
+
+      <div class="rounded-2xl border border-[#e2e8f0] bg-white p-5 sm:p-6 shadow-sm space-y-5">
+        <div class="flex gap-3">
+          <span class="w-9 h-9 rounded-xl bg-[#1e3a8a]/10 text-[#1e3a8a] grid place-items-center shrink-0">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </span>
+          <div class="min-w-0">
+            <div class="text-[12px] font-extrabold uppercase tracking-wider text-slate-500" data-i18n="visit.address">Address</div>
+            <p id="cfgAddress" class="mt-1 text-[14px] leading-relaxed text-[#0f172a] font-medium break-words">&nbsp;</p>
+          </div>
+        </div>
+
+        <div class="flex gap-3">
+          <span class="w-9 h-9 rounded-xl bg-[#1e3a8a]/10 text-[#1e3a8a] grid place-items-center shrink-0">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          </span>
+          <div class="min-w-0">
+            <div class="text-[12px] font-extrabold uppercase tracking-wider text-slate-500" data-i18n="visit.timings">Timings</div>
+            <p id="cfgTimings" class="mt-1 text-[14px] leading-relaxed text-[#0f172a] font-medium break-words">&nbsp;</p>
+          </div>
+        </div>
+
+        <div class="flex gap-3">
+          <span class="w-9 h-9 rounded-xl bg-[#1e3a8a]/10 text-[#1e3a8a] grid place-items-center shrink-0">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </span>
+          <div class="min-w-0">
+            <div class="text-[12px] font-extrabold uppercase tracking-wider text-slate-500" data-i18n="visit.phone">Phone</div>
+            <a id="cfgPhone" href="#" class="mt-1 inline-block text-[14px] leading-relaxed text-[#1e3a8a] font-bold hover:underline break-words">&nbsp;</a>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap gap-2 pt-1">
+          <a id="cfgWaBtn" href="#" target="_blank" rel="noopener"
+            class="whitespace-nowrap shrink-0 inline-flex items-center gap-2 rounded-xl bg-[#1e3a8a] hover:bg-[#172e6d] px-4 py-2.5 text-[13px] font-bold text-white transition">
+            <span data-i18n="visit.chat">Chat on WhatsApp</span>
+          </a>
+          <a id="cfgDirBtn" href="#" target="_blank" rel="noopener"
+            class="whitespace-nowrap shrink-0 inline-flex items-center gap-2 rounded-xl border border-[#e2e8f0] bg-white hover:bg-slate-50 px-4 py-2.5 text-[13px] font-bold text-slate-700 transition">
+            <span data-i18n="visit.directions">Get Directions</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="rounded-2xl border border-[#e2e8f0] bg-white p-2 shadow-sm overflow-hidden">
+        <iframe id="cfgMap" title="Studio location map" class="w-full h-[320px] sm:h-[380px] rounded-xl border-0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================= FOOTER ============================= -->
+<footer class="bg-[#0f172a] text-slate-300">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+    <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+      <div class="lg:col-span-2">
+        <div class="flex items-center gap-2">
+          <span class="w-9 h-9 rounded-xl bg-[#1e3a8a] text-white grid place-items-center font-extrabold text-[13px] shrink-0">DM</span>
+          <span class="text-[14px] font-extrabold text-white" id="footerName">Studio</span>
+        </div>
+        <p class="mt-3 text-[13px] leading-relaxed text-slate-400 max-w-md" data-i18n="footer.about">
+          Paint Protection Film, ceramic &amp; graphene coating, paint correction and deep interior cleaning in Preet Vihar, East Delhi.
+        </p>
+        <div class="mt-4 flex flex-wrap gap-2">
+          <span class="rounded-full bg-white/5 border border-white/10 px-3 py-1 text-[11px] font-semibold text-slate-300 whitespace-nowrap" data-i18n="footer.badge1">Trained Installers</span>
+          <span class="rounded-full bg-white/5 border border-white/10 px-3 py-1 text-[11px] font-semibold text-slate-300 whitespace-nowrap" data-i18n="footer.badge2">Written Warranty</span>
+          <span class="rounded-full bg-white/5 border border-white/10 px-3 py-1 text-[11px] font-semibold text-slate-300 whitespace-nowrap" data-i18n="footer.badge3">Genuine Products</span>
+        </div>
+      </div>
+
+      <div>
+        <div class="text-[12px] font-extrabold uppercase tracking-wider text-white" data-i18n="footer.links">Quick Links</div>
+        <ul class="mt-3 space-y-2 text-[13px]">
+          <li><a href="#services" class="hover:text-white whitespace-nowrap" data-i18n="nav.services">Services</a></li>
+          <li><a href="#demos" class="hover:text-white whitespace-nowrap" data-i18n="nav.demos">Live Demos</a></li>
+          <li><a href="#pricing" class="hover:text-white whitespace-nowrap" data-i18n="nav.pricing">Packages</a></li>
+          <li><a href="#estimator" class="hover:text-white whitespace-nowrap" data-i18n="nav.estimator">Estimator</a></li>
+          <li><a href="#visit" class="hover:text-white whitespace-nowrap" data-i18n="nav.visit">Visit Us</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="text-[12px] font-extrabold uppercase tracking-wider text-white" data-i18n="footer.contact">Contact</div>
+        <ul class="mt-3 space-y-2 text-[13px] text-slate-400">
+          <li><a id="footerPhone" href="#" class="hover:text-white break-words">&nbsp;</a></li>
+          <li><a id="footerWa" href="#" target="_blank" rel="noopener" class="hover:text-white whitespace-nowrap">WhatsApp</a></li>
+          <li class="text-[12px] leading-relaxed break-words" id="footerAddress">&nbsp;</li>
+          <li class="text-[12px] break-words" id="footerTimings">&nbsp;</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="mt-10 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <p class="text-[11px] text-slate-500 text-center sm:text-left" id="footerCopy">&nbsp;</p>
+      <p class="text-[11px] text-slate-500 text-center sm:text-right" data-i18n="footer.made">Built for car lovers in Delhi NCR 🇮🇳</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp -->
+<a id="floatWa" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"
+  class="fixed bottom-4 right-4 z-40 w-14 h-14 rounded-full bg-[#25D366] text-white grid place-items-center shadow-xl shadow-black/25 hover:scale-105 transition">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.05-.52-.099-.148-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0 0 20.464 3.488"/></svg>
+</a>
+
+<script>
+/* ============================================================================
+   ==========================  STUDIO_CONFIG  =================================
+   ----------------------------------------------------------------------------
+   👉 CLIENT CUSTOMISATION: change ONLY the values below (takes 60 seconds).
+   Everything on the page — name, phone, WhatsApp links, rating, reviews count,
+   map, videos, address, timings — is rendered from this single object.
+   ============================================================================ */
+const STUDIO_CONFIG = {
+  name: "The Detailing Mafia — Preet Vihar",
+  shortName: "DM",
+  tagline: "PPF & Detailing Studio",
+
+  address: "H-100, Opp. Bal Mandir Vidyalaya, New Rajdhani Enclave, Preet Vihar, New Delhi, Delhi 110092",
+  timings: "Mon–Sun: 11:00 AM – 8:00 PM",
+
+  phone: "+91 99997 05507",
+  whatsappNumber: "919999705507",   // digits only, with country code, NO + or spaces
+
+  googleRating: "4.5",
+  totalReviews: "511+",
+
+  mapEmbedUrl: "https://www.google.com/maps?q=The+Detailing+Mafia+Preet+Vihar+New+Delhi&output=embed",
+  mapLink: "https://www.google.com/maps/search/?api=1&query=The+Detailing+Mafia+Preet+Vihar+New+Delhi",
+
+  videos: [
+    { id: "ScMzIvxBSi4", title: "PPF Installation — Full Process at Our Preet Vihar Studio" },
+    { id: "aqz-KE-bpKQ", title: "Ceramic / Graphene Hydrophobic Water-Beading Demo" }
+  ]
+};
+/* ==========================  END STUDIO_CONFIG  ============================ */
+
+
+/* ============================================================================
+   TRANSLATIONS — English / Hinglish
+   ============================================================================ */
+const T = {
+  en: {
+    "brand.sub": "PPF & Detailing Studio",
+    "nav.services": "Services",
+    "nav.demos": "Live Demos",
+    "nav.pricing": "Packages",
+    "nav.estimator": "Estimator",
+    "nav.reviews": "Reviews",
+    "nav.visit": "Visit Us",
+    "nav.cta": "WhatsApp Quote",
+
+    "hero.badge": "Preet Vihar, East Delhi · Open All 7 Days",
+    "hero.title": "Give your car the showroom finish it deserves",
+    "hero.sub": "Paint protection film, ceramic & graphene coating, paint correction and deep interior cleaning — done by trained hands in Preet Vihar, Delhi.",
+    "hero.cta1": "Get a Free Quote on WhatsApp",
+    "hero.cta2": "See Live Demos",
+    "hero.onGoogle": "on Google",
+    "hero.reviews": "verified reviews",
+    "hero.warranty": "Up to 10-year PPF warranty",
+    "hero.preview": "Studio Preview",
+    "hero.live": "Live",
+    "hero.mini1": "PPF",
+    "hero.mini2": "Coating",
+    "hero.mini3": "Warranty",
+    "hero.mini3v": "On Paper",
+
+    "services.kicker": "Our Services",
+    "services.title": "What we do — in simple words",
+    "services.sub": "No confusing jargon. Here is exactly what each service does, who it is for, and how long it lasts.",
+    "services.what": "What it does",
+    "services.who": "Who needs it",
+    "services.last": "How long it lasts",
+
+    "demo.title": "Try it yourself — live demos",
+    "demo.sub": "Real physics, drawn live in your browser. No videos, no tricks.",
+    "demo.a.title": "Self-Healing PPF",
+    "demo.a.desc": "Drag your finger on the paint to make scratches, then apply heat.",
+    "demo.a.btn": "Apply Heat / Sunlight",
+    "demo.a.reset": "Reset",
+    "demo.a.hint": "Drag here to scratch",
+    "demo.b.title": "Water Beading — Coated vs Untreated",
+    "demo.b.desc": "Spray water and mud on both panels and watch the difference.",
+    "demo.b.btn": "Spray Water & Mud",
+    "demo.b.left": "Untreated Paint",
+    "demo.b.right": "Ceramic / Graphene Coated",
+    "demo.c.title": "Paint Correction — Before / After",
+    "demo.c.desc": "Drag the slider to see swirl marks disappear.",
+    "demo.c.before": "Before",
+    "demo.c.after": "After",
+    "demo.c.hint": "Tip: drag anywhere on the image — works with touch too.",
+
+    "cmp.kicker": "Quick Compare",
+    "cmp.title": "PPF vs Ceramic / Graphene Coating",
+    "cmp.sub": "Not sure which one you need? Here is the honest difference.",
+    "cmp.col0": "Feature",
+    "cmp.col2": "Ceramic / Graphene",
+
+    "pricing.kicker": "Transparent Pricing",
+    "pricing.title": "Transparent ₹ packages",
+    "pricing.sub": "Indicative starting prices for a mid-size hatchback / sedan. Final price depends on car size and paint condition.",
+    "pricing.note": "* Prices are indicative and exclusive of GST. Actual quote is shared after a free paint inspection at the studio.",
+    "pricing.popular": "Most Popular",
+    "pricing.book": "Book on WhatsApp",
+    "pricing.from": "onwards",
+
+    "est.kicker": "Price Estimator",
+    "est.title": "Car-wise live price estimator",
+    "est.sub": "Pick your car, pick a service, see your price instantly.",
+    "est.car": "Your Car",
+    "est.service": "Service",
+    "est.tier": "Finish / Tier",
+    "est.model": "Enter Car Model",
+    "est.modelPh": "e.g. Scorpio-N / Virtus",
+    "est.body": "Body Type",
+    "est.estimate": "Your Estimated Price",
+    "est.note": "Final quote after free paint inspection.",
+    "est.book": "Book Free Paint Inspection on WhatsApp",
+    "est.otherOption": "+ Other Car",
+    "est.placeholder": "Select your car to see price",
+
+    "videos.kicker": "Watch",
+    "videos.title": "See the work in action",
+    "videos.sub": "Click any card to play. Videos load only when you tap — so the page stays fast.",
+    "videos.yt": "Open directly on YouTube ↗",
+
+    "reviews.kicker": "Reviews",
+    "reviews.title": "What our customers say",
+    "reviews.sub": "Real Google reviews from our Preet Vihar studio.",
+    "reviews.onGoogle": "Google reviews",
+
+    "visit.kicker": "Find Us",
+    "visit.title": "Visit our studio",
+    "visit.sub": "Walk in for a free paint inspection — no appointment needed.",
+    "visit.address": "Address",
+    "visit.timings": "Timings",
+    "visit.phone": "Phone",
+    "visit.chat": "Chat on WhatsApp",
+    "visit.directions": "Get Directions",
+
+    "footer.about": "Paint Protection Film, ceramic & graphene coating, paint correction and deep interior cleaning in Preet Vihar, East Delhi.",
+    "footer.badge1": "Trained Installers",
+    "footer.badge2": "Written Warranty",
+    "footer.badge3": "Genuine Products",
+    "footer.links": "Quick Links",
+    "footer.contact": "Contact",
+    "footer.made": "Built for car lovers in Delhi NCR 🇮🇳",
+    "footer.rights": "All rights reserved."
+  },
+
+  hi: {
+    "brand.sub": "PPF & Detailing Studio",
+    "nav.services": "Services",
+    "nav.demos": "Live Demo",
+    "nav.pricing": "Packages",
+    "nav.estimator": "Price Calculator",
+    "nav.reviews": "Reviews",
+    "nav.visit": "Visit Karein",
+    "nav.cta": "WhatsApp Quote",
+
+    "hero.badge": "Preet Vihar, East Delhi · Saaton din khula",
+    "hero.title": "Apni car ko wapas showroom jaisi chamak dein",
+    "hero.sub": "Paint protection film, ceramic aur graphene coating, paint correction aur deep interior cleaning — Preet Vihar, Delhi mein trained team ke saath.",
+    "hero.cta1": "WhatsApp pe Free Quote Lein",
+    "hero.cta2": "Live Demo Dekhein",
+    "hero.onGoogle": "Google par",
+    "hero.reviews": "verified reviews",
+    "hero.warranty": "PPF par 10 saal tak warranty",
+    "hero.preview": "Studio Preview",
+    "hero.live": "Live",
+    "hero.mini1": "PPF",
+    "hero.mini2": "Coating",
+    "hero.mini3": "Warranty",
+    "hero.mini3v": "Likha Hua",
+
+    "services.kicker": "Hamari Services",
+    "services.title": "Hum kya karte hain — simple bhasha mein",
+    "services.sub": "Koi confusing technical baat nahi. Har service kya karti hai, kiske liye hai aur kitna chalegi — sab clear.",
+    "services.what": "Kya karta hai",
+    "services.who": "Kisko chahiye",
+    "services.last": "Kitna chalta hai",
+
+    "demo.title": "Khud try karein — live demo",
+    "demo.sub": "Asli physics, aapke browser mein live. Koi video nahi, koi trick nahi.",
+    "demo.a.title": "Self-Healing PPF",
+    "demo.a.desc": "Paint pe ungli se scratches banayein, phir heat lagayein.",
+    "demo.a.btn": "Heat / Dhoop Lagayein",
+    "demo.a.reset": "Reset",
+    "demo.a.hint": "Scratch banane ke liye yahan drag karein",
+    "demo.b.title": "Water Beading — Coated vs Bina Coating",
+    "demo.b.desc": "Dono panels pe paani aur keechad spray karein aur fark dekhein.",
+    "demo.b.btn": "Paani & Keechad Spray",
+    "demo.b.left": "Bina Coating",
+    "demo.b.right": "Ceramic / Graphene Coated",
+    "demo.c.title": "Paint Correction — Pehle / Baad Mein",
+    "demo.c.desc": "Slider kheenchkar swirl marks gayab hote dekhein.",
+    "demo.c.before": "Pehle",
+    "demo.c.after": "Baad Mein",
+    "demo.c.hint": "Tip: image par kahin bhi drag karein — touch se bhi chalta hai.",
+
+    "cmp.kicker": "Quick Compare",
+    "cmp.title": "PPF vs Ceramic / Graphene Coating",
+    "cmp.sub": "Samajh nahi aa raha kaunsa lein? Yeh raha seedha fark.",
+    "cmp.col0": "Feature",
+    "cmp.col2": "Ceramic / Graphene",
+
+    "pricing.kicker": "Transparent Pricing",
+    "pricing.title": "Transparent ₹ packages",
+    "pricing.sub": "Mid-size hatchback / sedan ke liye shuruaati price. Final price car size aur paint condition pe depend karta hai.",
+    "pricing.note": "* Price indicative hai aur GST alag hai. Final quote studio par free paint inspection ke baad milega.",
+    "pricing.popular": "Sabse Popular",
+    "pricing.book": "WhatsApp pe Book",
+    "pricing.from": "se shuru",
+
+    "est.kicker": "Price Calculator",
+    "est.title": "Car ke hisaab se live price",
+    "est.sub": "Apni car chunein, service chunein, price turant dekhein.",
+    "est.car": "Aapki Car",
+    "est.service": "Service",
+    "est.tier": "Finish / Tier",
+    "est.model": "Car Model Likhein",
+    "est.modelPh": "jaise Scorpio-N / Virtus",
+    "est.body": "Body Type",
+    "est.estimate": "Aapka Estimate",
+    "est.note": "Final quote free paint inspection ke baad.",
+    "est.book": "WhatsApp pe Free Paint Inspection Book Karein",
+    "est.otherOption": "+ Doosri Car",
+    "est.placeholder": "Price dekhne ke liye car chunein",
+
+    "videos.kicker": "Dekhein",
+    "videos.title": "Kaam ko action mein dekhein",
+    "videos.sub": "Card par click karein. Video tabhi load hoti hai jab aap tap karte hain — page fast rehta hai.",
+    "videos.yt": "YouTube par seedha kholein ↗",
+
+    "reviews.kicker": "Reviews",
+    "reviews.title": "Customers kya kehte hain",
+    "reviews.sub": "Preet Vihar studio ke asli Google reviews.",
+    "reviews.onGoogle": "Google reviews",
+
+    "visit.kicker": "Hum Kahan Hain",
+    "visit.title": "Studio aayein",
+    "visit.sub": "Free paint inspection ke liye seedha aa jayein — appointment ki zaroorat nahi.",
+    "visit.address": "Address",
+    "visit.timings": "Timing",
+    "visit.phone": "Phone",
+    "visit.chat": "WhatsApp pe Chat",
+    "visit.directions": "Directions Lein",
+
+    "footer.about": "Paint Protection Film, ceramic aur graphene coating, paint correction aur deep interior cleaning — Preet Vihar, East Delhi.",
+    "footer.badge1": "Trained Installers",
+    "footer.badge2": "Written Warranty",
+    "footer.badge3": "Genuine Products",
+    "footer.links": "Quick Links",
+    "footer.contact": "Contact",
+    "footer.made": "Delhi NCR ke car lovers ke liye banaya gaya 🇮🇳",
+    "footer.rights": "All rights reserved."
+  }
+};
+
+let LANG = "en";
+const t = (k) => (T[LANG] && T[LANG][k]) || T.en[k] || k;
+
+
+/* ============================================================================
+   DATA — Services, Packages, Cars, Comparison, Reviews
+   ============================================================================ */
+const SERVICES = [
+  {
+    id: "ppf", icon: "shield",
+    title: { en: "PPF (Paint Protection Film)", hi: "PPF (Paint Protection Film)" },
+    what: {
+      en: "A thick, transparent film pasted on your car body. It takes the hit from stone chips, road rash, minor scratches and bird droppings — so your original paint stays untouched.",
+      hi: "Car body pe ek mota transparent film lagti hai. Stone chips, road rash, chhoti scratches aur bird droppings ka vaar film pehle sahegi — aapki original paint safe rahegi."
+    },
+    who: {
+      en: "Best for new cars, expensive cars, and anyone who drives a lot on highways.",
+      hi: "Nayi car, mehngi car, ya highway par zyada driving karne walon ke liye best."
+    },
+    last: {
+      en: "Lasts 5–10 years depending on the film grade.",
+      hi: "Film grade ke hisaab se 5–10 saal chalti hai."
+    }
+  },
+  {
+    id: "ceramic", icon: "drop",
+    title: { en: "Ceramic / Graphene Coating", hi: "Ceramic / Graphene Coating" },
+    what: {
+      en: "A hard, glossy layer that bonds to your paint. Water beads up and rolls off, dust sticks less, and the car becomes far easier to wash.",
+      hi: "Paint pe ek hard glossy layer jud jaati hai. Paani beeds banake beh jaata hai, dhool kam chipakti hai, aur car dhona bahut aasaan ho jaata hai."
+    },
+    who: {
+      en: "For anyone who wants a long-lasting shine and easier weekly washing.",
+      hi: "Jinko lambe samay tak chamak aur aasaan weekly washing chahiye."
+    },
+    last: {
+      en: "3–5 years with basic yearly maintenance.",
+      hi: "Basic yearly maintenance ke saath 3–5 saal."
+    }
+  },
+  {
+    id: "correction", icon: "sparkle",
+    title: { en: "Paint Correction & Polish", hi: "Paint Correction & Polish" },
+    what: {
+      en: "Machine polishing that removes swirl marks, fine scratches and dull patches — bringing back the deep mirror gloss your paint had when new.",
+      hi: "Machine polishing se swirl marks, fine scratches aur dull patches nikal jaate hain — paint wapas mirror jaisi chamakne lagti hai."
+    },
+    who: {
+      en: "Needed before any coating, and for any car older than 2 years.",
+      hi: "Kisi bhi coating se pehle zaroori, aur 2 saal se purani car ke liye."
+    },
+    last: {
+      en: "Gloss stays 1–2 years with good washing habits.",
+      hi: "Achhi washing habit ke saath chamak 1–2 saal rehti hai."
+    }
+  },
+  {
+    id: "interior", icon: "seat",
+    title: { en: "Deep Interior Cleaning", hi: "Deep Interior Cleaning" },
+    what: {
+      en: "Seat shampooing, roof lining, dashboard, door pads, AC vents and full sanitisation — every corner cleaned, not just vacuumed.",
+      hi: "Seat shampoo, roof lining, dashboard, door pads, AC vents aur full sanitisation — har kona saaf, sirf vacuum nahi."
+    },
+    who: {
+      en: "For family cars, cabs, and anyone with kids, pets or food spills.",
+      hi: "Family car, cab, aur jinke ghar mein bacche ya pets hain unke liye."
+    },
+    last: {
+      en: "One-time job; stays fresh 6–12 months with care.",
+      hi: "Ek baar ka kaam; dhyan rakhein to 6–12 mahine fresh."
+    }
+  },
+  {
+    id: "foam", icon: "foam",
+    title: { en: "Snow Foam Wash", hi: "Snow Foam Wash" },
+    what: {
+      en: "Thick foam lifts dirt off the paint before any cloth touches it, so washing does not create new scratches.",
+      hi: "Mota foam paint se dhool utaar deta hai kapde ko chhune se pehle — washing se nayi scratches nahi banti."
+    },
+    who: {
+      en: "Ideal regular wash for every car, especially before a coating or PPF.",
+      hi: "Har car ke liye regular wash, khaas taur par coating ya PPF se pehle."
+    },
+    last: {
+      en: "A 45–60 minute service.",
+      hi: "45–60 minute ki service."
+    }
+  }
+];
+
+const ICONS = {
+  shield: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>',
+  drop: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a7 7 0 0 0 7-7c0-4-7-13-7-13S5 11 5 15a7 7 0 0 0 7 7z"/></svg>',
+  sparkle: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M18 15l.9 2.1L21 18l-2.1.9L18 21l-.9-2.1L15 18l2.1-.9z"/></svg>',
+  seat: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 18V8a3 3 0 0 1 3-3h2a3 3 0 0 1 3 3v6"/><path d="M5 18h14"/><path d="M16 18v-4a2 2 0 0 0-2-2H9"/></svg>',
+  foam: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="8" r="3"/><circle cx="16" cy="7" r="2.4"/><circle cx="13" cy="14" r="3.2"/><circle cx="6" cy="16" r="2.2"/><path d="M18 15.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5z"/></svg>'
+};
+
+const PACKAGES = [
+  {
+    id: "pkg-foam",
+    title: { en: "Snow Foam Wash", hi: "Snow Foam Wash" },
+    price: "₹999",
+    desc: {
+      en: "Thick foam pre-wash, two-bucket hand wash, tyre dressing and quick wax.",
+      hi: "Mota foam pre-wash, two-bucket hand wash, tyre dressing aur quick wax."
+    },
+    features: {
+      en: ["pH-neutral snow foam", "Two-bucket scratch-free wash", "Alloy & tyre dressing", "Towel dried, no water spots"],
+      hi: ["pH-neutral snow foam", "Two-bucket scratch-free wash", "Alloy aur tyre dressing", "Towel se dry, water spots nahi"]
+    }
+  },
+  {
+    id: "pkg-interior",
+    title: { en: "Deep Interior Cleaning", hi: "Deep Interior Cleaning" },
+    price: "₹3,499",
+    desc: {
+      en: "Full interior deep clean with shampoo, steam and sanitisation.",
+      hi: "Shampoo, steam aur sanitisation ke saath full interior deep clean."
+    },
+    features: {
+      en: ["Seat & carpet shampoo", "Roof lining & door pads", "AC vent + dashboard detail", "Odour removal & sanitisation"],
+      hi: ["Seat aur carpet shampoo", "Roof lining aur door pads", "AC vent + dashboard detail", "Bad smell removal aur sanitisation"]
+    }
+  },
+  {
+    id: "pkg-correction",
+    title: { en: "Paint Correction & Polish", hi: "Paint Correction & Polish" },
+    price: "₹8,999",
+    desc: {
+      en: "Machine polishing to remove swirl marks and bring back mirror gloss.",
+      hi: "Swirl marks hatane aur mirror gloss wapas laane ke liye machine polishing."
+    },
+    features: {
+      en: ["1-step or 2-step machine polish", "Swirl & fine scratch removal", "Gloss enhancement", "Panel wipe & inspection"],
+      hi: ["1-step ya 2-step machine polish", "Swirl aur fine scratch removal", "Gloss improvement", "Panel wipe aur inspection"]
+    }
+  },
+  {
+    id: "pkg-ceramic",
+    title: { en: "Ceramic / Graphene Coating (3–5 Yr)", hi: "Ceramic / Graphene Coating (3–5 Saal)" },
+    price: "₹18,999",
+    popular: true,
+    desc: {
+      en: "Hydrophobic coating with real water beading, easier washes and deep gloss.",
+      hi: "Hydrophobic coating — asli water beading, aasaan washing aur deep gloss."
+    },
+    features: {
+      en: ["Graphene 3 Yr or Ceramic 5 Yr", "Real hydrophobic water beading", "UV & dust resistance", "Warranty card + yearly check"],
+      hi: ["Graphene 3 Saal ya Ceramic 5 Saal", "Asli hydrophobic water beading", "UV aur dhool se protection", "Warranty card + yearly check"]
+    }
+  },
+  {
+    id: "pkg-ppf",
+    title: { en: "PPF (Paint Protection Film 5–10 Yr)", hi: "PPF (Paint Protection Film 5–10 Saal)" },
+    price: "₹59,999",
+    desc: {
+      en: "Transparent self-healing film that absorbs stone chips and road rash.",
+      hi: "Transparent self-healing film jo stone chips aur road rash absorb karti hai."
+    },
+    features: {
+      en: ["Self-healing top coat", "Gloss / Matte / Ultra options", "Stone chip & scratch shield", "5–10 yr written warranty"],
+      hi: ["Self-healing top coat", "Gloss / Matte / Ultra options", "Stone chip aur scratch shield", "5–10 saal likhi hui warranty"]
+    }
+  }
+];
+
+const COMPARISON = [
+  {
+    label: { en: "Protection from stone chips", hi: "Stone chips se protection" },
+    ppf: { en: "Yes — the film absorbs the hit", hi: "Haan — film vaar absorb karti hai" },
+    ceramic: { en: "No", hi: "Nahi" }
+  },
+  {
+    label: { en: "Protection from minor scratches", hi: "Chhoti scratches se protection" },
+    ppf: { en: "Yes — self-healing film", hi: "Haan — self-healing film" },
+    ceramic: { en: "Limited — layer can mark", hi: "Limited — layer par nishan aa sakta hai" }
+  },
+  {
+    label: { en: "Gloss & shine", hi: "Chamak aur gloss" },
+    ppf: { en: "Very high (gloss film)", hi: "Bahut zyada (gloss film)" },
+    ceramic: { en: "Very high — deep wet look", hi: "Bahut zyada — deep wet look" }
+  },
+  {
+    label: { en: "Water beading", hi: "Water beading" },
+    ppf: { en: "Good", hi: "Achhi" },
+    ceramic: { en: "Excellent", hi: "Behtareen" }
+  },
+  {
+    label: { en: "Ease of washing", hi: "Dhona kitna aasaan" },
+    ppf: { en: "Easy", hi: "Aasaan" },
+    ceramic: { en: "Easiest", hi: "Sabse aasaan" }
+  },
+  {
+    label: { en: "Typical life", hi: "Kitna chalta hai" },
+    ppf: { en: "5–10 years", hi: "5–10 saal" },
+    ceramic: { en: "3–5 years", hi: "3–5 saal" }
+  },
+  {
+    label: { en: "Best for", hi: "Kiske liye best" },
+    ppf: { en: "New / premium cars, highway use", hi: "Nayi / premium car, highway driving" },
+    ceramic: { en: "Shine, easy washing, all cars", hi: "Chamak, aasaan washing, sabhi cars" }
+  }
+];
+
+const CARS = [
+  { id: "swift",    name: "Maruti Swift",    body: "Hatchback",    mult: 0.85, art: "hatch" },
+  { id: "city",     name: "Honda City",      body: "Sedan",        mult: 1.00, art: "sedan" },
+  { id: "nexon",    name: "Tata Nexon",      body: "Compact SUV",  mult: 1.12, art: "csuv" },
+  { id: "creta",    name: "Hyundai Creta",   body: "Mid-Size SUV", mult: 1.25, art: "csuv" },
+  { id: "thar",     name: "Mahindra Thar",   body: "Off-Road SUV", mult: 1.30, art: "suv" },
+  { id: "fortuner", name: "Toyota Fortuner", body: "Full-Size SUV", mult: 1.55, art: "suv" }
+];
+
+const BODY_TYPES = [
+  { id: "hatch", label: "Hatchback",    mult: 0.85 },
+  { id: "sedan", label: "Sedan",        mult: 1.00 },
+  { id: "csuv",  label: "Compact SUV",  mult: 1.15 },
+  { id: "suv",   label: "Full-Size SUV", mult: 1.45 }
+];
+const BODY_ART = { hatch: "hatch", sedan: "sedan", csuv: "csuv", suv: "suv" };
+
+const SERVICE_PRICES = [
+  {
+    id: "foam", base: 1299,
+    name: { en: "Snow Foam Wash", hi: "Snow Foam Wash" },
+    tiers: [
+      { id: "std", label: { en: "Standard Wash", hi: "Standard Wash" }, m: 1.0 },
+      { id: "wax", label: { en: "Wash + Wax", hi: "Wash + Wax" }, m: 1.5 }
+    ]
+  },
+  {
+    id: "interior", base: 4999,
+    name: { en: "Deep Interior Cleaning", hi: "Deep Interior Cleaning" },
+    tiers: [
+      { id: "std", label: { en: "Standard", hi: "Standard" }, m: 1.0 },
+      { id: "prem", label: { en: "Premium + Sanitisation", hi: "Premium + Sanitisation" }, m: 1.35 }
+    ]
+  },
+  {
+    id: "correction", base: 12999,
+    name: { en: "Paint Correction & Polish", hi: "Paint Correction & Polish" },
+    tiers: [
+      { id: "one", label: { en: "1-Step Polish", hi: "1-Step Polish" }, m: 1.0 },
+      { id: "two", label: { en: "2-Step Correction", hi: "2-Step Correction" }, m: 1.5 }
+    ]
+  },
+  {
+    id: "ceramic", base: 24999,
+    name: { en: "Ceramic / Graphene Coating", hi: "Ceramic / Graphene Coating" },
+    tiers: [
+      { id: "g3", label: { en: "Graphene — 3 Year", hi: "Graphene — 3 Saal" }, m: 1.0 },
+      { id: "c5", label: { en: "Ceramic — 5 Year", hi: "Ceramic — 5 Saal" }, m: 1.4 }
+    ]
+  },
+  {
+    id: "ppf", base: 79999,
+    name: { en: "PPF (Paint Protection Film)", hi: "PPF (Paint Protection Film)" },
+    tiers: [
+      { id: "gloss", label: { en: "Gloss — 5 Year", hi: "Gloss — 5 Saal" }, m: 1.0 },
+      { id: "matte", label: { en: "Matte — 5 Year", hi: "Matte — 5 Saal" }, m: 1.12 },
+      { id: "selfheal", label: { en: "Self-Healing — 10 Year", hi: "Self-Healing — 10 Saal" }, m: 1.45 }
+    ]
+  }
+];
+
+const REVIEWS = [
+  {
+    name: "Rohit Sharma", car: "Hyundai Creta", rating: 5,
+    text: { en: "Got PPF done on my new Creta. The finish is flawless and you cannot even see the film edges. Very patient team, explained everything before starting.", hi: "Nayi Creta par PPF karwaya. Finish bilkul perfect hai, film ke edges dikhte hi nahi. Team bahut patient hai, kaam shuru karne se pehle sab samjhaya." }
+  },
+  {
+    name: "Anjali Verma", car: "Honda City", rating: 5,
+    text: { en: "The graphene coating is genuinely worth it. Water just rolls off and washing takes half the time now. Studio is clean and they show you the whole process.", hi: "Graphene coating sach mein paisa vasool hai. Paani beh jaata hai aur washing aadhe time mein ho jaati hai. Studio saaf hai aur pura process dikhate hain." }
+  },
+  {
+    name: "Imran Qureshi", car: "Tata Nexon", rating: 4,
+    text: { en: "Swirl marks on my Nexon were really bad. After paint correction the paint looks better than new. Took a full day but the result was worth the wait.", hi: "Mere Nexon par swirl marks bahut the. Paint correction ke baad paint nayi se bhi better lagti hai. Pura din laga but result worth tha." }
+  },
+  {
+    name: "Sneha Kapoor", car: "Maruti Swift", rating: 5,
+    text: { en: "Booked a deep interior clean on WhatsApp and got a slot the same week. The car smells fresh and the seats look brand new. Fair pricing, no hidden charges.", hi: "WhatsApp par deep interior clean book kiya aur usi hafte slot mil gaya. Car fresh smell kar rahi hai aur seats nayi lag rahi hain. Price sahi, koi hidden charge nahi." }
+  }
+];
+
+
+/* ============================================================================
+   CAR SIDE-PROFILE SVG ART  (studio-card style, not cartoonish)
+   ============================================================================ */
+const CAR_ART = {
+  hatch: {
+    body: "M 46 126 C 42 110 50 100 68 96 L 106 84 C 124 62 152 52 188 52 L 246 54 C 278 57 300 72 314 90 L 350 100 C 364 104 370 112 370 124 L 370 130 C 370 136 366 140 358 140 L 330 140 A 27 27 0 0 0 276 140 L 130 140 A 27 27 0 0 0 76 140 L 52 140 C 47 140 46 136 46 132 Z",
+    glass: "M 112 88 C 128 68 154 58 186 58 L 242 60 C 264 62 280 72 292 86 Z",
+    wheels: [[103, 140], [303, 140]],
+    wheelR: 27
+  },
+  sedan: {
+    body: "M 30 124 C 26 108 36 100 56 96 L 96 88 C 116 68 146 58 186 58 L 266 60 C 296 63 316 76 332 92 L 374 102 C 390 106 396 114 396 124 L 396 130 C 396 136 392 140 384 140 L 342 140 A 27 27 0 0 0 288 140 L 132 140 A 27 27 0 0 0 78 140 L 40 140 C 33 140 30 136 30 130 Z",
+    glass: "M 100 92 C 120 72 148 64 186 64 L 262 66 C 288 69 304 80 316 92 Z",
+    wheels: [[105, 140], [315, 140]],
+    wheelR: 27
+  },
+  csuv: {
+    body: "M 46 124 C 42 106 52 96 72 92 L 106 78 C 124 56 154 46 192 46 L 252 48 C 286 51 310 66 326 84 L 358 96 C 372 100 378 108 378 120 L 378 128 C 378 134 374 138 366 138 L 342 138 A 29 29 0 0 0 284 138 L 136 138 A 29 29 0 0 0 78 138 L 54 138 C 49 138 46 134 46 130 Z",
+    glass: "M 112 82 C 130 60 158 52 192 52 L 250 54 C 276 57 294 70 306 84 Z",
+    wheels: [[107, 138], [313, 138]],
+    wheelR: 29
+  },
+  suv: {
+    body: "M 34 122 C 30 104 40 92 60 88 L 96 74 C 116 52 148 42 188 42 L 272 44 C 306 47 330 62 346 82 L 378 94 C 392 98 398 106 398 118 L 398 126 C 398 132 394 136 386 136 L 356 136 A 31 31 0 0 0 294 136 L 140 136 A 31 31 0 0 0 78 136 L 42 136 C 37 136 34 132 34 128 Z",
+    glass: "M 104 78 C 124 58 154 48 190 48 L 268 50 C 296 53 314 66 328 82 Z",
+    wheels: [[109, 136], [325, 136]],
+    wheelR: 31
+  }
+};
+
+function carSVG(type, dark) {
+  const key = CAR_ART[type] ? type : "sedan";
+  const a = CAR_ART[key];
+  const uid = key + (dark ? "-d" : "-l");
+  const g1 = dark ? "#4a6dc4" : "#3b5ba9";
+  const g2 = dark ? "#1e3a8a" : "#1e3a8a";
+  const g3 = dark ? "#0b1740" : "#122255";
+  const stroke = dark ? "#dbe4f7" : "#0f172a";
+
+  const wheelMarkup = a.wheels.map(([cx, cy]) =>
+    `<circle cx="${cx}" cy="${cy}" r="${a.wheelR}" fill="#111827"/>
+     <circle cx="${cx}" cy="${cy}" r="${a.wheelR * 0.58}" fill="#9ca3af"/>
+     <circle cx="${cx}" cy="${cy}" r="${a.wheelR * 0.24}" fill="#4b5563"/>`
+  ).join("");
+
+  return `
+  <svg viewBox="0 0 420 180" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Car side profile">
+    <defs>
+      <linearGradient id="paint-${uid}" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="${g1}"/>
+        <stop offset="48%" stop-color="${g2}"/>
+        <stop offset="100%" stop-color="${g3}"/>
+      </linearGradient>
+      <linearGradient id="glass-${uid}" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#b7c6dd"/>
+        <stop offset="52%" stop-color="#5b6c86"/>
+        <stop offset="100%" stop-color="#1e293b"/>
+      </linearGradient>
+      <linearGradient id="shine-${uid}" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#ffffff" stop-opacity="0.42"/>
+        <stop offset="55%" stop-color="#ffffff" stop-opacity="0.04"/>
+        <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+      </linearGradient>
+      <radialGradient id="shadow-${uid}">
+        <stop offset="0%" stop-color="#0f172a" stop-opacity="0.30"/>
+        <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+
+    <ellipse cx="214" cy="169" rx="176" ry="9" fill="url(#shadow-${uid})"/>
+
+    <path d="${a.body}" fill="url(#paint-${uid})" stroke="${stroke}" stroke-opacity="0.20" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="${a.body}" fill="url(#shine-${uid})"/>
+
+    <path d="${a.glass}" fill="url(#glass-${uid})" stroke="${stroke}" stroke-opacity="0.28" stroke-width="1.1" stroke-linejoin="round"/>
+    <path d="${a.glass}" fill="none" stroke="#ffffff" stroke-opacity="0.30" stroke-width="1.4"/>
+
+    ${wheelMarkup}
+  </svg>`;
+}
+
+
+/* ============================================================================
+   HELPERS
+   ============================================================================ */
+const $ = (sel, root) => (root || document).querySelector(sel);
+const $$ = (sel, root) => Array.from((root || document).querySelectorAll(sel));
+
+function waLink(message) {
+  return "https://wa.me/" + STUDIO_CONFIG.whatsappNumber + "?text=" + encodeURIComponent(message);
+}
+
+function formatINR(n) {
+  return "₹" + Math.round(n).toLocaleString("en-IN");
+}
+
+function roundTo(n, step) {
+  return Math.round(n / step) * step;
+}
+
+function escapeHtml(str) {
+  return String(str).replace(/[&<>"']/g, function (c) {
+    return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+  });
+}
+
+
+/* ============================================================================
+   RENDERERS
+   ============================================================================ */
+function renderServices() {
+  const grid = $("#servicesGrid");
+  if (!grid) return;
+  grid.innerHTML = SERVICES.map(function (s) {
+    return `
+      <article class="card-hover rounded-2xl border border-[#e2e8f0] bg-white p-5 shadow-sm">
+        <div class="w-10 h-10 rounded-xl bg-[#1e3a8a]/10 text-[#1e3a8a] grid place-items-center">${ICONS[s.icon] || ICONS.shield}</div>
+        <h3 class="mt-3.5 text-[15px] font-extrabold text-[#0f172a] leading-snug">${escapeHtml(s.title[LANG] || s.title.en)}</h3>
+
+        <div class="mt-3.5 space-y-3">
+          <div>
+            <div class="text-[10px] font-extrabold uppercase tracking-wider text-[#d97706]">${escapeHtml(t("services.what"))}</div>
+            <p class="mt-1 text-[13px] leading-relaxed text-slate-600">${escapeHtml(s.what[LANG] || s.what.en)}</p>
+          </div>
+          <div>
+            <div class="text-[10px] font-extrabold uppercase tracking-wider text-[#1e3a8a]">${escapeHtml(t("services.who"))}</div>
+            <p class="mt-1 text-[13px] leading-relaxed text-slate-600">${escapeHtml(s.who[LANG] || s.who.en)}</p>
+          </div>
+          <div class="rounded-lg bg-[#f8fafc] border border-[#e2e8f0] px-3 py-2">
+            <div class="text-[10px] font-extrabold uppercase tracking-wider text-slate-500">${escapeHtml(t("services.last"))}</div>
+            <p class="mt-0.5 text-[13px] font-bold text-[#0f172a]">${escapeHtml(s.last[LANG] || s.last.en)}</p>
+          </div>
+        </div>
+      </article>`;
+  }).join("");
+}
+
+function renderComparison() {
+  const body = $("#cmpBody");
+  if (!body) return;
+  body.innerHTML = COMPARISON.map(function (row) {
+    return `
+      <tr class="bg-white">
+        <td class="px-4 py-3 font-semibold text-slate-600 align-top">${escapeHtml(row.label[LANG] || row.label.en)}</td>
+        <td class="px-4 py-3 font-bold text-[#0f172a] align-top">${escapeHtml(row.ppf[LANG] || row.ppf.en)}</td>
+        <td class="px-4 py-3 font-bold text-[#0f172a] align-top">${escapeHtml(row.ceramic[LANG] || row.ceramic.en)}</td>
+      </tr>`;
+  }).join("");
+}
+
+function renderPackages() {
+  const grid = $("#packagesGrid");
+  if (!grid) return;
+  grid.innerHTML = PACKAGES.map(function (p) {
+    const feats = (p.features[LANG] || p.features.en).map(function (f) {
+      return `<li class="flex items-start gap-2 text-[13px] text-slate-600 leading-relaxed">
+                <span class="text-emerald-600 font-bold shrink-0 mt-[1px]">✓</span>
+                <span>${escapeHtml(f)}</span>
+              </li>`;
+    }).join("");
+
+    const msg = (LANG === "hi" ? "Namaste " : "Hi ") + STUDIO_CONFIG.name + ", " +
+      (LANG === "hi" ? "mujhe " : "I am interested in the ") +
+      (p.title[LANG] || p.title.en) +
+      (LANG === "hi" ? " package chahiye (from " : " package (from ") + p.price + "). " +
+      (LANG === "hi" ? "Details share karein." : "Please share details.");
+
+    return `
+      <article class="card-hover relative rounded-2xl border ${p.popular ? "border-[#1e3a8a] ring-2 ring-[#1e3a8a]/15" : "border-[#e2e8f0]"} bg-white p-5 shadow-sm flex flex-col">
+        ${p.popular ? `<span class="absolute -top-2.5 left-4 rounded-full bg-[#1e3a8a] px-2.5 py-1 text-[10px] font-extrabold text-white whitespace-nowrap shrink-0">${escapeHtml(t("pricing.popular"))}</span>` : ""}
+        <h3 class="text-[14px] font-extrabold text-[#0f172a] leading-snug pr-2">${escapeHtml(p.title[LANG] || p.title.en)}</h3>
+        <div class="mt-2 flex items-baseline gap-1.5">
+          <span class="text-[26px] font-extrabold tracking-tight text-[#1e3a8a] leading-none">${escapeHtml(p.price)}</span>
+          <span class="text-[11px] font-semibold text-slate-500 whitespace-nowrap">${escapeHtml(t("pricing.from"))}</span>
+        </div>
+        <p class="mt-2 text-[12.5px] leading-relaxed text-slate-600">${escapeHtml(p.desc[LANG] || p.desc.en)}</p>
+        <ul class="mt-3.5 space-y-1.5 flex-1">${feats}</ul>
+        <a href="${waLink(msg)}" target="_blank" rel="noopener"
+           class="mt-4 inline-flex items-center justify-center gap-2 rounded-xl ${p.popular ? "bg-[#1e3a8a] hover:bg-[#172e6d] text-white" : "border border-[#e2e8f0] bg-white hover:bg-slate-50 text-slate-800"} px-4 py-2.5 text-[13px] font-bold transition whitespace-nowrap shrink-0">
+          ${escapeHtml(t("pricing.book"))}
+        </a>
+      </article>`;
+  }).join("");
+}
+
+function renderReviews() {
+  const grid = $("#reviewsGrid");
+  if (!grid) return;
+  grid.innerHTML = REVIEWS.map(function (r) {
+    const stars = "★★★★★".slice(0, r.rating) + "☆☆☆☆☆".slice(0, 5 - r.rating);
+    return `
+      <article class="rounded-2xl border border-[#e2e8f0] bg-white p-5 shadow-sm flex flex-col">
+        <div class="flex items-center gap-2.5">
+          <span class="w-9 h-9 rounded-full bg-[#1e3a8a] text-white grid place-items-center text-[13px] font-extrabold shrink-0">${escapeHtml(r.name.charAt(0))}</span>
+          <div class="min-w-0">
+            <div class="text-[13px] font-extrabold text-[#0f172a] truncate">${escapeHtml(r.name)}</div>
+            <div class="text-[11px] text-slate-500 truncate">${escapeHtml(r.car)}</div>
+          </div>
+        </div>
+        <div class="mt-2.5 text-[#d97706] text-sm leading-none tracking-tight">${stars}</div>
+        <p class="mt-2 text-[13px] leading-relaxed text-slate-600 flex-1">"${escapeHtml(r.text[LANG] || r.text.en)}"</p>
+        <div class="mt-3 flex items-center gap-1.5 text-[10px] font-bold text-slate-400">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.6 6.9L22 9.6l-5.4 4.8 1.7 7.1L12 17.7 5.7 21.5l1.7-7.1L2 9.6l7.4-.7z"/></svg>
+          <span>Google</span>
+        </div>
+      </article>`;
+  }).join("");
+}
+
+function renderVideos() {
+  const grid = $("#videoGrid");
+  if (!grid) return;
+  grid.innerHTML = "";
+
+  STUDIO_CONFIG.videos.forEach(function (v) {
+    const card = document.createElement("div");
+    card.className = "group rounded-2xl overflow-hidden border border-[#e2e8f0] bg-white shadow-sm";
+
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "relative block w-full aspect-video bg-slate-900 overflow-hidden";
+    btn.setAttribute("aria-label", "Play video: " + v.title);
+
+    const img = document.createElement("img");
+    img.src = "https://i.ytimg.com/vi/" + encodeURIComponent(v.id) + "/hqdefault.jpg";
+    img.alt = v.title;
+    img.loading = "lazy";
+    img.className = "w-full h-full object-cover opacity-90 group-hover:opacity-100 transition-opacity duration-200";
+    img.onerror = function () { img.style.display = "none"; };
+
+    const overlay = document.createElement("span");
+    overlay.className = "absolute inset-0 grid place-items-center";
+    overlay.innerHTML =
+      '<span class="w-14 h-14 rounded-full bg-white/95 grid place-items-center shadow-xl">' +
+        '<svg width="20" height="20" viewBox="0 0 24 24" fill="#1e3a8a" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>' +
+      '</span>';
+
+    btn.appendChild(img);
+    btn.appendChild(overlay);
+
+    btn.addEventListener("click", function () {
+      const wrap = document.createElement("div");
+      wrap.className = "relative w-full aspect-video bg-black";
+      wrap.innerHTML =
+        '<iframe class="absolute inset-0 w-full h-full" ' +
+        'src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(v.id) + '?autoplay=1&rel=0" ' +
+        'title="' + escapeHtml(v.title) + '" frameborder="0" ' +
+        'referrerpolicy="strict-origin-when-cross-origin" ' +
+        'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" ' +
+        'allowfullscreen></iframe>';
+      btn.replaceWith(wrap);
+    });
+
+    const info = document.createElement("div");
+    info.className = "p-4";
+    info.innerHTML =
+      '<h3 class="text-[13.5px] font-extrabold text-[#0f172a] leading-snug">' + escapeHtml(v.title) + '</h3>' +
+      '<a href="https://www.youtube.com/watch?v=' + encodeURIComponent(v.id) + '" target="_blank" rel="noopener" ' +
+      'class="mt-1.5 inline-block text-[11.5px] font-bold text-[#1e3a8a] hover:underline">' +
+      escapeHtml(t("videos.yt")) + '</a>';
+
+    card.appendChild(btn);
+    card.appendChild(info);
+    grid.appendChild(card);
+  });
+}
+
+function renderConfig() {
+  const c = STUDIO_CONFIG;
+
+  $("#brandName").textContent = c.shortName === "DM" ? "The Detailing Mafia" : c.shortName;
+  const fn = $("#footerName");
+  if (fn) fn.textContent = c.name;
+
+  const addrEl = $("#cfgAddress");
+  if (addrEl) addrEl.textContent = c.address;
+  const timeEl = $("#cfgTimings");
+  if (timeEl) timeEl.textContent = c.timings;
+
+  const phoneEl = $("#cfgPhone");
+  if (phoneEl) {
+    phoneEl.textContent = c.phone;
+    phoneEl.href = "tel:" + c.phone.replace(/\s+/g, "");
+  }
+
+  const footerPhone = $("#footerPhone");
+  if (footerPhone) {
+    footerPhone.textContent = c.phone;
+    footerPhone.href = "tel:" + c.phone.replace(/\s+/g, "");
+  }
+  const fa = $("#footerAddress");
+  if (fa) fa.textContent = c.address;
+  const ft = $("#footerTimings");
+  if (ft) ft.textContent = c.timings;
+
+  const map = $("#cfgMap");
+  if (map) map.src = c.mapEmbedUrl;
+
+  const dir = $("#cfgDirBtn");
+  if (dir) dir.href = c.mapLink;
+
+  const general = LANG === "hi"
+    ? "Namaste " + c.name + "! Main apni car ke liye quote chahata hoon. Please details aur available slot share karein."
+    : "Hi " + c.name + ", I would like a quote for my car. Please share the details and available slots.";
+
+  ["#navWa", "#heroWa", "#cfgWaBtn", "#floatWa", "#footerWa"].forEach(function (sel) {
+    const el = $(sel);
+    if (el) el.href = waLink(general);
+  });
+
+  $("#heroRating").textContent = c.googleRating;
+  $("#heroReviews").textContent = c.totalReviews;
+  const rr = $("#revRating");
+  if (rr) rr.textContent = c.googleRating;
+  const rc = $("#revCount");
+  if (rc) rc.textContent = c.totalReviews;
+
+  const copy = $("#footerCopy");
+  if (copy) copy.textContent = "© " + new Date().getFullYear() + " " + c.name + ". " + t("footer.rights");
+}
+
+
+/* ============================================================================
+   PRICE ESTIMATOR
+   ============================================================================ */
+const carSelect = $("#carSelect");
+const otherCarFields = $("#otherCarFields");
+const otherModel = $("#otherModel");
+const otherBody = $("#otherBody");
+const serviceSelect = $("#serviceSelect");
+const tierSelect = $("#tierSelect");
+const priceOut = $("#priceOut");
+const priceNote = $("#priceNote");
+const estWa = $("#estWa");
+
+function buildCarSelect() {
+  const prev = carSelect.value;
+  const opts = CARS.map(function (c) {
+    return '<option value="' + c.id + '">' + escapeHtml(c.name + " (" + c.body + ")") + "</option>";
+  }).join("");
+  carSelect.innerHTML = opts + '<option value="other">' + escapeHtml(t("est.otherOption")) + "</option>";
+  if (prev) carSelect.value = prev;
+  if (!carSelect.value) carSelect.value = CARS[0].id;
+}
+
+function buildBodySelect() {
+  const prev = otherBody.value;
+  otherBody.innerHTML = BODY_TYPES.map(function (b) {
+    return '<option value="' + b.id + '">' + escapeHtml(b.label) + "</option>";
+  }).join("");
+  if (prev) otherBody.value = prev;
+}
+
+function buildServiceSelect() {
+  const prev = serviceSelect.value;
+  serviceSelect.innerHTML = SERVICE_PRICES.map(function (s) {
+    return '<option value="' + s.id + '">' + escapeHtml(s.name[LANG] || s.name.en) + "</option>";
+  }).join("");
+  if (prev) serviceSelect.value = prev;
+  if (!serviceSelect.value) serviceSelect.value = SERVICE_PRICES[0].id;
+}
+
+function buildTierSelect() {
+  const svc = SERVICE_PRICES.find(function (s) { return s.id === serviceSelect.value; }) || SERVICE_PRICES[0];
+  const prev = tierSelect.value;
+  tierSelect.innerHTML = svc.tiers.map(function (tr) {
+    return '<option value="' + tr.id + '">' + escapeHtml(tr.label[LANG] || tr.label.en) + "</option>";
+  }).join("");
+  if (prev && svc.tiers.some(function (x) { return x.id === prev; })) {
+    tierSelect.value = prev;
+  } else {
+    tierSelect.value = svc.tiers[0].id;
+  }
+}
+
+function getSelectedCar() {
+  const val = carSelect.value;
+  if (val === "other") {
+    const model = (otherModel.value || "").trim();
+    const bodyId = otherBody.value || "sedan";
+    const body = BODY_TYPES.find(function (b) { return b.id === bodyId; }) || BODY_TYPES[1];
+    return {
+      name: model || "Custom Car",
+      body: body.label,
+      mult: body.mult,
+      art: BODY_ART[body.id] || "sedan"
+    };
+  }
+  const car = CARS.find(function (c) { return c.id === val; }) || CARS[0];
+  return { name: car.name, body: car.body, mult: car.mult, art: car.art };
+}
+
+function updateEstimate() {
+  const car = getSelectedCar();
+  const svc = SERVICE_PRICES.find(function (s) { return s.id === serviceSelect.value; }) || SERVICE_PRICES[0];
+  const tier = svc.tiers.find(function (x) { return x.id === tierSelect.value; }) || svc.tiers[0];
+
+  const base = svc.base * car.mult * tier.m;
+  const low = roundTo(base * 0.92, 100);
+  const high = roundTo(base * 1.12, 100);
+
+  priceOut.textContent = formatINR(low) + " – " + formatINR(high);
+
+  const svcName = svc.name[LANG] || svc.name.en;
+  const tierName = tier.label[LANG] || tier.label.en;
+
+  priceNote.textContent = car.name + " · " + car.body + " · " + svcName + " · " + tierName;
+
+  const artHost = $("#estCarArt");
+  if (artHost) artHost.innerHTML = carSVG(car.art, true);
+
+  const msg =
+    (LANG === "hi" ? "Namaste " : "Hi ") + STUDIO_CONFIG.name + "!\n\n" +
+    (LANG === "hi" ? "Main FREE paint inspection book karna chahta hoon.\n\n" : "I would like to book a FREE paint inspection.\n\n") +
+    (LANG === "hi" ? "Car: " : "Car: ") + car.name + " (" + car.body + ")\n" +
+    (LANG === "hi" ? "Service: " : "Service: ") + svcName + "\n" +
+    (LANG === "hi" ? "Tier / Finish: " : "Tier / Finish: ") + tierName + "\n" +
+    (LANG === "hi" ? "Estimated price: " : "Estimated price: ") + formatINR(low) + " – " + formatINR(high) + "\n\n" +
+    (LANG === "hi" ? "Next available slot share karein." : "Please share the next available slot.");
+
+  estWa.href = waLink(msg);
+}
+
+function refreshEstimatorUI() {
+  otherCarFields.classList.toggle("hidden", carSelect.value !== "other");
+  updateEstimate();
+}
+
+
+/* ============================================================================
+   DEMO A — Self-Healing PPF
+   ----------------------------------------------------------------------------
+   Uses BOTH pointer events (mouse/pen) and touch events (mobile) with a clean
+   separation to avoid double-firing. touch-action: none on the canvas plus
+   preventDefault on touch handlers guarantees the page never scrolls while
+   dragging.
+   ============================================================================ */
+const ppfDemo = (function () {
+  const canvas = $("#ppfCanvas");
+  if (!canvas) return { resize: function () {} };
+  const ctx = canvas.getContext("2d");
+
+  let W = 300, H = 240, dpr = 1;
+  let scratches = [];
+  let drawing = false;
+  let current = null;
+  let heating = null;
+
+  function paintBase() {
+    const g = ctx.createLinearGradient(0, 0, 0, H);
+    g.addColorStop(0, "#2a4488");
+    g.addColorStop(0.42, "#1e3a8a");
+    g.addColorStop(1, "#0d1a44");
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 0, W, H);
+
+    const g2 = ctx.createLinearGradient(0, 0, W, H);
+    g2.addColorStop(0, "rgba(255,255,255,0.22)");
+    g2.addColorStop(0.32, "rgba(255,255,255,0.02)");
+    g2.addColorStop(0.58, "rgba(255,255,255,0.14)");
+    g2.addColorStop(1, "rgba(255,255,255,0)");
+    ctx.fillStyle = g2;
+    ctx.fillRect(0, 0, W, H);
+
+    ctx.fillStyle = "rgba(255,255,255,0.10)";
+    ctx.fillRect(0, H * 0.20, W, 2);
+    ctx.fillStyle = "rgba(255,255,255,0.055)";
+    ctx.fillRect(0, H * 0.74, W, 1.5);
+
+    ctx.fillStyle = "rgba(217,119,6,0.35)";
+    ctx.fillRect(0, H - 3, W, 3);
+  }
+
+  function scratchCenterX(s) {
+    if (!s.pts.length) return 0;
+    let sum = 0;
+    for (let i = 0; i < s.pts.length; i++) sum += s.pts[i].x;
+    return sum / s.pts.length;
+  }
+
+  function drawScratch(s, alpha) {
+    if (s.pts.length < 2) return;
+    ctx.save();
+    ctx.lineCap = "round";
+    ctx.lineJoin = "round";
+
+    ctx.beginPath();
+    ctx.moveTo(s.pts[0].x, s.pts[0].y);
+    for (let i = 1; i < s.pts.length; i++) ctx.lineTo(s.pts[i].x, s.pts[i].y);
+
+    ctx.strokeStyle = "rgba(8,14,34," + (0.30 * alpha).toFixed(3) + ")";
+    ctx.lineWidth = 2.8;
+    ctx.stroke();
+
+    ctx.strokeStyle = "rgba(226,232,240," + (0.62 * alpha).toFixed(3) + ")";
+    ctx.lineWidth = 1.1;
+    ctx.stroke();
+
+    ctx.restore();
+  }
+
+  function drawAllScratches() {
+    for (let i = 0; i < scratches.length; i++) drawScratch(scratches[i], 1);
+  }
+
+  function staticFrame() {
+    paintBase();
+    drawAllScratches();
+  }
+
+  function frame() {
+    const now = performance.now();
+    let glowX = null;
+
+    if (heating) {
+      const p = (now - heating.t0) / heating.dur;
+      if (p >= 1) {
+        heating = null;
+        scratches = [];
+        glowX = null;
+      } else {
+        glowX = -100 + p * (W + 200);
+      }
+    }
+
+    paintBase();
+
+    for (let i = 0; i < scratches.length; i++) {
+      const s = scratches[i];
+      let a = 1;
+      if (glowX !== null) {
+        const cx = scratchCenterX(s);
+        a = (cx + 60 - glowX) / 120;
+        a = Math.max(0, Math.min(1, a));
+      }
+      if (a > 0.01) drawScratch(s, a);
+    }
+
+    if (glowX !== null) {
+      const cy = H * 0.5;
+      const rad = Math.max(W, H) * 0.78;
+      const rg = ctx.createRadialGradient(glowX, cy, 6, glowX, cy, rad);
+      rg.addColorStop(0, "rgba(251,191,36,0.55)");
+      rg.addColorStop(0.40, "rgba(217,119,6,0.24)");
+      rg.addColorStop(1, "rgba(217,119,6,0)");
+      ctx.fillStyle = rg;
+      ctx.fillRect(0, 0, W, H);
+    }
+
+    if (heating) requestAnimationFrame(frame);
+  }
+
+  function resize() {
+    const rect = canvas.getBoundingClientRect();
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    W = Math.max(1, rect.width);
+    H = Math.max(1, rect.height);
+    canvas.width = Math.round(W * dpr);
+    canvas.height = Math.round(H * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    staticFrame();
+  }
+
+  function toLocal(clientX, clientY) {
+    const rect = canvas.getBoundingClientRect();
+    return { x: clientX - rect.left, y: clientY - rect.top };
+  }
+
+  /* ---- shared drawing logic ---- */
+  function startDraw(clientX, clientY) {
+    if (heating) return;
+    drawing = true;
+    current = { pts: [toLocal(clientX, clientY)] };
+    scratches.push(current);
+  }
+
+  function moveDraw(clientX, clientY) {
+    if (!drawing || !current || heating) return;
+    const p = toLocal(clientX, clientY);
+    const last = current.pts[current.pts.length - 1];
+    if (Math.hypot(p.x - last.x, p.y - last.y) < 2.2) return;
+    current.pts.push(p);
+    staticFrame();
+  }
+
+  function endDraw() {
+    drawing = false;
+    current = null;
+  }
+
+  /* ---- pointer events (mouse / pen) ---- */
+  let pointerActive = false;
+  let pointerId = null;
+
+  canvas.addEventListener("pointerdown", function (e) {
+    if (e.pointerType === "touch") return; // touch handlers take over
+    if (e.pointerType === "mouse" && e.button !== 0) return;
+    e.preventDefault();
+    pointerActive = true;
+    pointerId = e.pointerId;
+    try { canvas.setPointerCapture(e.pointerId); } catch (err) {}
+    startDraw(e.clientX, e.clientY);
+  });
+
+  canvas.addEventListener("pointermove", function (e) {
+    if (!pointerActive || e.pointerId !== pointerId) return;
+    e.preventDefault();
+    moveDraw(e.clientX, e.clientY);
+  }, { passive: false });
+
+  function pointerEnd(e) {
+    if (!pointerActive || (e && e.pointerId !== pointerId)) return;
+    pointerActive = false;
+    pointerId = null;
+    endDraw();
+  }
+  canvas.addEventListener("pointerup", pointerEnd);
+  canvas.addEventListener("pointercancel", pointerEnd);
+  canvas.addEventListener("pointerleave", function (e) {
+    if (pointerActive && e.pointerId === pointerId) endDraw();
+  });
+
+  /* ---- touch events (mobile) ---- */
+  let touchActive = false;
+
+  canvas.addEventListener("touchstart", function (e) {
+    e.preventDefault();
+    touchActive = true;
+    startDraw(e.touches[0].clientX, e.touches[0].clientY);
+  }, { passive: false });
+
+  canvas.addEventListener("touchmove", function (e) {
+    if (!touchActive) return;
+    e.preventDefault();
+    moveDraw(e.touches[0].clientX, e.touches[0].clientY);
+  }, { passive: false });
+
+  function touchEnd(e) {
+    if (!touchActive) return;
+    if (e) e.preventDefault();
+    touchActive = false;
+    endDraw();
+  }
+  canvas.addEventListener("touchend", touchEnd, { passive: false });
+  canvas.addEventListener("touchcancel", touchEnd, { passive: false });
+
+  /* ---- buttons ---- */
+  const heatBtn = $("#ppfHeatBtn");
+  if (heatBtn) {
+    heatBtn.addEventListener("click", function () {
+      if (heating) return;
+      if (!scratches.length) return;
+      heating = { t0: performance.now(), dur: 2000 };
+      requestAnimationFrame(frame);
+    });
+  }
+
+  const resetBtn = $("#ppfResetBtn");
+  if (resetBtn) {
+    resetBtn.addEventListener("click", function () {
+      heating = null;
+      scratches = [];
+      staticFrame();
+    });
+  }
+
+  return { resize: resize };
+})();
+
+
+/* ============================================================================
+   DEMO B — Hydrophobic Water Beading
+   ============================================================================ */
+const beadDemo = (function () {
+  const leftCanvas = $("#beadLeft");
+  const rightCanvas = $("#beadRight");
+  if (!leftCanvas || !rightCanvas) return { resize: function () {} };
+
+  const lc = leftCanvas.getContext("2d");
+  const rc = rightCanvas.getContext("2d");
+
+  let lw = 1, lh = 1, rw = 1, rh = 1, dpr = 1;
+  let leftParticles = [];
+  let rightParticles = [];
+  let rafId = null;
+  let running = false;
+
+  function setupCanvas(canvas, ctx) {
+    const rect = canvas.getBoundingClientRect();
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const w = Math.max(1, rect.width);
+    const h = Math.max(1, rect.height);
+    canvas.width = Math.round(w * dpr);
+    canvas.height = Math.round(h * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    return { w: w, h: h };
+  }
+
+  function paintDull() {
+    const g = lc.createLinearGradient(0, 0, 0, lh);
+    g.addColorStop(0, "#5a6478");
+    g.addColorStop(0.42, "#495366");
+    g.addColorStop(1, "#2b3244");
+    lc.fillStyle = g;
+    lc.fillRect(0, 0, lw, lh);
+
+    lc.fillStyle = "rgba(255,255,255,0.05)";
+    lc.fillRect(0, 0, lw, lh);
+
+    lc.fillStyle = "rgba(255,255,255,0.07)";
+    lc.fillRect(0, lh * 0.30, lw, 1.5);
+  }
+
+  function paintGlossy() {
+    const g = rc.createLinearGradient(0, 0, 0, rh);
+    g.addColorStop(0, "#2a4a9c");
+    g.addColorStop(0.38, "#1e3a8a");
+    g.addColorStop(0.72, "#101f4e");
+    g.addColorStop(1, "#08122e");
+    rc.fillStyle = g;
+    rc.fillRect(0, 0, rw, rh);
+
+    const g2 = rc.createLinearGradient(0, 0, rw, rh);
+    g2.addColorStop(0, "rgba(255,255,255,0.30)");
+    g2.addColorStop(0.36, "rgba(255,255,255,0.03)");
+    g2.addColorStop(0.62, "rgba(255,255,255,0.18)");
+    g2.addColorStop(1, "rgba(255,255,255,0)");
+    rc.fillStyle = g2;
+    rc.fillRect(0, 0, rw, rh);
+
+    rc.fillStyle = "rgba(255,255,255,0.13)";
+    rc.fillRect(0, rh * 0.24, rw, 2);
+  }
+
+  function drawLeftStatic() {
+    lc.clearRect(0, 0, lw, lh);
+    paintDull();
+
+    for (let i = 0; i < leftParticles.length; i++) {
+      const p = leftParticles[i];
+
+      if (p.mud) {
+        lc.save();
+        lc.beginPath();
+        lc.moveTo(p.x, p.y);
+        lc.lineTo(p.x + p.wobble * 0.5, p.y + p.len);
+        lc.lineTo(p.x + p.wobble, p.y + p.len * 1.15);
+        lc.lineTo(p.x + p.r, p.y + p.r * 0.4);
+        lc.closePath();
+        lc.fillStyle = "rgba(120,86,48," + p.a.toFixed(3) + ")";
+        lc.fill();
+        lc.restore();
+      } else {
+        lc.save();
+        lc.beginPath();
+        lc.ellipse(p.x, p.y, p.r * 1.55, p.r * 0.72, 0, 0, Math.PI * 2);
+        lc.fillStyle = "rgba(190,215,240," + p.a.toFixed(3) + ")";
+        lc.fill();
+        lc.restore();
+      }
+    }
+  }
+
+  function drawRightStatic() {
+    rc.clearRect(0, 0, rw, rh);
+    paintGlossy();
+  }
+
+  function drawBead(p) {
+    const r = p.r;
+    const g = rc.createRadialGradient(p.x - r * 0.38, p.y - r * 0.42, r * 0.1, p.x, p.y, r);
+    g.addColorStop(0, "rgba(255,255,255,0.95)");
+    g.addColorStop(0.55, "rgba(191,219,254,0.55)");
+    g.addColorStop(1, "rgba(96,165,250,0.12)");
+    rc.beginPath();
+    rc.arc(p.x, p.y, r, 0, Math.PI * 2);
+    rc.fillStyle = g;
+    rc.fill();
+    rc.strokeStyle = "rgba(255,255,255,0.45)";
+    rc.lineWidth = 0.7;
+    rc.stroke();
+  }
+
+  function loop() {
+    drawLeftStatic();
+    drawRightStatic();
+
+    rightParticles = rightParticles.filter(function (p) {
+      p.vy += 0.16;
+      p.y += p.vy;
+      p.x += p.vx;
+      if (p.x < 2 || p.x > rw - 2) p.vx *= -1;
+      drawBead(p);
+      return p.y < rh + 40;
+    });
+
+    if (rightParticles.length > 0) {
+      rafId = requestAnimationFrame(loop);
+    } else {
+      rafId = null;
+      running = false;
+    }
+  }
+
+  function spray() {
+    if (rafId) {
+      cancelAnimationFrame(rafId);
+      rafId = null;
+    }
+
+    leftParticles = [];
+    rightParticles = [];
+
+    const lCount = 70;
+    for (let i = 0; i < lCount; i++) {
+      const isMud = Math.random() < 0.30;
+      leftParticles.push({
+        x: Math.random() * lw,
+        y: Math.random() * lh,
+        r: 2 + Math.random() * 4.5,
+        a: 0.28 + Math.random() * 0.38,
+        mud: isMud,
+        len: isMud ? 10 + Math.random() * 40 : 0,
+        wobble: isMud ? (Math.random() - 0.5) * 10 : 0
+      });
+    }
+
+    const rCount = 55;
+    for (let i = 0; i < rCount; i++) {
+      rightParticles.push({
+        x: 6 + Math.random() * Math.max(1, rw - 12),
+        y: -20 - Math.random() * rh * 0.85,
+        r: 2.2 + Math.random() * 3.6,
+        vy: 0.7 + Math.random() * 1.9,
+        vx: (Math.random() - 0.5) * 0.5
+      });
+    }
+
+    if (!running) {
+      running = true;
+      rafId = requestAnimationFrame(loop);
+    }
+  }
+
+  function reset() {
+    if (rafId) {
+      cancelAnimationFrame(rafId);
+      rafId = null;
+    }
+    running = false;
+    leftParticles = [];
+    rightParticles = [];
+    drawLeftStatic();
+    drawRightStatic();
+  }
+
+  function resize() {
+    const l = setupCanvas(leftCanvas, lc);
+    const r = setupCanvas(rightCanvas, rc);
+    lw = l.w; lh = l.h;
+    rw = r.w; rh = r.h;
+    reset();
+  }
+
+  const sprayBtn = $("#beadSprayBtn");
+  if (sprayBtn) sprayBtn.addEventListener("click", spray);
+  const resetBtn = $("#beadResetBtn");
+  if (resetBtn) resetBtn.addEventListener("click", reset);
+
+  return { resize: resize };
+})();
+
+
+/* ============================================================================
+   DEMO C — Before / After Paint Correction Slider
+   ----------------------------------------------------------------------------
+   Uses pointer events for mouse/pen and touch events for mobile with clean
+   separation. touch-action: none on the wrap + inner canvases prevents page
+   scroll while dragging.
+   ============================================================================ */
+const compareDemo = (function () {
+  const wrap = $("#cmpWrap");
+  const beforeLayer = $("#cmpBeforeLayer");
+  const handle = $("#cmpHandle");
+  const afterCanvas = $("#cmpAfter");
+  const beforeCanvas = $("#cmpBefore");
+
+  if (!wrap || !beforeLayer || !handle || !afterCanvas || !beforeCanvas) {
+    return { resize: function () {} };
+  }
+
+  const ac = afterCanvas.getContext("2d");
+  const bc = beforeCanvas.getContext("2d");
+
+  let W = 1, H = 1, dpr = 1;
+  let dragging = false;
+  let position = 50;
+
+  const swirls = (function () {
+    let seed = 987654321;
+    function rnd() {
+      seed = (seed * 1664525 + 1013904223) % 4294967296;
+      return seed / 4294967296;
+    }
+    const arr = [];
+    for (let i = 0; i < 110; i++) {
+      arr.push({
+        x: rnd(),
+        y: rnd(),
+        r: 0.012 + rnd() * 0.07,
+        a: 0.05 + rnd() * 0.16,
+        w: 0.7 + rnd() * 1.1
+      });
+    }
+    return arr;
+  })();
+
+  function paintPanel(ctx, gloss) {
+    ctx.clearRect(0, 0, W, H);
+
+    const base = ctx.createLinearGradient(0, 0, 0, H);
+    if (gloss) {
+      base.addColorStop(0, "#2a4a9c");
+      base.addColorStop(0.32, "#1e3a8a");
+      base.addColorStop(0.62, "#0d1a44");
+      base.addColorStop(1, "#050d22");
+    } else {
+      base.addColorStop(0, "#59637a");
+      base.addColorStop(0.38, "#4a5468");
+      base.addColorStop(1, "#2c3344");
+    }
+    ctx.fillStyle = base;
+    ctx.fillRect(0, 0, W, H);
+
+    if (gloss) {
+      for (let i = 0; i < 3; i++) {
+        const cx = W * (0.14 + i * 0.31);
+        const bw = W * 0.16;
+        const g = ctx.createLinearGradient(cx - bw, 0, cx + bw, 0);
+        g.addColorStop(0, "rgba(255,255,255,0)");
+        g.addColorStop(0.5, "rgba(190,218,255,0.30)");
+        g.addColorStop(1, "rgba(255,255,255,0)");
+        ctx.fillStyle = g;
+        ctx.beginPath();
+        ctx.moveTo(cx - bw, 0);
+        ctx.lineTo(cx + bw, 0);
+        ctx.lineTo(cx + bw * 0.35, H);
+        ctx.lineTo(cx - bw * 1.55, H);
+        ctx.closePath();
+        ctx.fill();
+      }
+
+      const sh = ctx.createLinearGradient(0, H * 0.6, 0, H);
+      sh.addColorStop(0, "rgba(0,0,0,0)");
+      sh.addColorStop(1, "rgba(0,0,0,0.45)");
+      ctx.fillStyle = sh;
+      ctx.fillRect(0, 0, W, H);
+
+      const am = ctx.createLinearGradient(0, H * 0.78, W, H * 0.88);
+      am.addColorStop(0, "rgba(217,119,6,0)");
+      am.addColorStop(0.5, "rgba(217,119,6,0.16)");
+      am.addColorStop(1, "rgba(217,119,6,0)");
+      ctx.fillStyle = am;
+      ctx.fillRect(0, 0, W, H);
+    } else {
+      ctx.fillStyle = "rgba(255,255,255,0.075)";
+      ctx.fillRect(0, 0, W, H);
+
+      const minDim = Math.min(W, H);
+      for (let i = 0; i < swirls.length; i++) {
+        const s = swirls[i];
+        ctx.beginPath();
+        ctx.arc(s.x * W, s.y * H, s.r * minDim, 0, Math.PI * 2);
+        ctx.strokeStyle = "rgba(255,255,255," + s.a.toFixed(3) + ")";
+        ctx.lineWidth = s.w;
+        ctx.stroke();
+      }
+
+      for (let i = 0; i < 8; i++) {
+        const bx = (i * 0.137 + 0.08) * W;
+        const by = (i * 0.271 + 0.15) * H;
+        const br = minDim * (0.10 + (i % 3) * 0.05);
+        const g = ctx.createRadialGradient(bx, by, 0, bx, by, br);
+        g.addColorStop(0, "rgba(120,130,150,0.22)");
+        g.addColorStop(1, "rgba(120,130,150,0)");
+        ctx.fillStyle = g;
+        ctx.beginPath();
+        ctx.arc(bx, by, br, 0, Math.PI * 2);
+        ctx.fill();
+      }
+    }
+  }
+
+  function draw() {
+    paintPanel(bc, false);
+    paintPanel(ac, true);
+  }
+
+  function resize() {
+    const rect = wrap.getBoundingClientRect();
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    W = Math.max(1, rect.width);
+    H = Math.max(1, rect.height);
+
+    [afterCanvas, beforeCanvas].forEach(function (c) {
+      c.width = Math.round(W * dpr);
+      c.height = Math.round(H * dpr);
+    });
+    ac.setTransform(dpr, 0, 0, dpr, 0, 0);
+    bc.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+    draw();
+    applyPosition(position);
+  }
+
+  function applyPosition(p) {
+    position = Math.max(0, Math.min(100, p));
+    beforeLayer.style.clipPath = "inset(0 " + (100 - position) + "% 0 0)";
+    handle.style.left = position + "%";
+  }
+
+  function setFromClientX(clientX) {
+    const rect = wrap.getBoundingClientRect();
+    if (rect.width <= 0) return;
+    applyPosition(((clientX - rect.left) / rect.width) * 100);
+  }
+
+  /* ---- shared drag logic ---- */
+  function startDrag(clientX) {
+    dragging = true;
+    setFromClientX(clientX);
+  }
+
+  function moveDrag(clientX) {
+    if (!dragging) return;
+    setFromClientX(clientX);
+  }
+
+  function endDrag() {
+    dragging = false;
+  }
+
+  /* ---- pointer events (mouse / pen) ---- */
+  let pointerActive = false;
+  let pointerId = null;
+
+  wrap.addEventListener("pointerdown", function (e) {
+    if (e.pointerType === "touch") return; // touch handlers take over
+    if (e.pointerType === "mouse" && e.button !== 0) return;
+    e.preventDefault();
+    pointerActive = true;
+    pointerId = e.pointerId;
+    try { wrap.setPointerCapture(e.pointerId); } catch (err) {}
+    startDrag(e.clientX);
+  });
+
+  wrap.addEventListener("pointermove", function (e) {
+    if (!pointerActive || e.pointerId !== pointerId) return;
+    e.preventDefault();
+    moveDrag(e.clientX);
+  }, { passive: false });
+
+  function pointerEnd(e) {
+    if (!pointerActive || (e && e.pointerId !== pointerId)) return;
+    pointerActive = false;
+    pointerId = null;
+    endDrag();
+  }
+  wrap.addEventListener("pointerup", pointerEnd);
+  wrap.addEventListener("pointercancel", pointerEnd);
+  window.addEventListener("pointerup", pointerEnd);
+
+  /* ---- touch events (mobile) ---- */
+  let touchActive = false;
+
+  wrap.addEventListener("touchstart", function (e) {
+    e.preventDefault();
+    touchActive = true;
+    startDrag(e.touches[0].clientX);
+  }, { passive: false });
+
+  wrap.addEventListener("touchmove", function (e) {
+    if (!touchActive) return;
+    e.preventDefault();
+    moveDrag(e.touches[0].clientX);
+  }, { passive: false });
+
+  function touchEnd(e) {
+    if (!touchActive) return;
+    if (e) e.preventDefault();
+    touchActive = false;
+    endDrag();
+  }
+  wrap.addEventListener("touchend", touchEnd, { passive: false });
+  wrap.addEventListener("touchcancel", touchEnd, { passive: false });
+
+  return { resize: resize };
+})();
+
+
+/* ============================================================================
+   LANGUAGE TOGGLE
+   ============================================================================ */
+function applyLanguage() {
+  document.documentElement.lang = LANG === "hi" ? "hi" : "en";
+
+  document.querySelectorAll(".lang-btn").forEach(function (b) {
+    b.classList.toggle("active", b.getAttribute("data-lang") === LANG);
+  });
+
+  document.querySelectorAll("[data-i18n]").forEach(function (el) {
+    el.textContent = t(el.getAttribute("data-i18n"));
+  });
+
+  document.querySelectorAll("[data-i18n-ph]").forEach(function (el) {
+    el.placeholder = t(el.getAttribute("data-i18n-ph"));
+  });
+
+  renderConfig();
+  renderServices();
+  renderComparison();
+  renderPackages();
+  renderReviews();
+  renderVideos();
+
+  buildServiceSelect();
+  buildTierSelect();
+  refreshEstimatorUI();
+}
+
+function initLanguageToggle() {
+  document.querySelectorAll(".lang-btn").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      const lang = btn.getAttribute("data-lang");
+      if (lang === LANG) return;
+      LANG = lang;
+      applyLanguage();
+    });
+  });
+}
+
+
+/* ============================================================================
+   MOBILE MENU
+   ============================================================================ */
+function initMobileMenu() {
+  const btn = $("#menuBtn");
+  const menu = $("#mobileMenu");
+  if (!btn || !menu) return;
+
+  btn.addEventListener("click", function () {
+    const isHidden = menu.classList.contains("hidden");
+    menu.classList.toggle("hidden", !isHidden);
+    btn.setAttribute("aria-expanded", String(isHidden));
+  });
+
+  menu.querySelectorAll("a").forEach(function (a) {
+    a.addEventListener("click", function () {
+      menu.classList.add("hidden");
+      btn.setAttribute("aria-expanded", "false");
+    });
+  });
+}
+
+
+/* ============================================================================
+   BOOT
+   ============================================================================ */
+function init() {
+  // Static selects that don't depend on language
+  buildCarSelect();
+  buildBodySelect();
+
+  // Apply language — renders all dynamic sections and builds service/tier selects
+  initLanguageToggle();
+  applyLanguage();
+
+  // Wire estimator events AFTER initial render
+  carSelect.addEventListener("change", refreshEstimatorUI);
+  otherModel.addEventListener("input", updateEstimate);
+  otherBody.addEventListener("change", updateEstimate);
+  serviceSelect.addEventListener("change", function () {
+    buildTierSelect();
+    updateEstimate();
+  });
+  tierSelect.addEventListener("change", updateEstimate);
+
+  // Mobile menu
+  initMobileMenu();
+
+  // Hero car art (static, not language-dependent)
+  const heroArt = $("#heroCarArt");
+  if (heroArt) heroArt.innerHTML = carSVG("sedan", false);
+
+  // Canvas demos — resize after first paint
+  requestAnimationFrame(function () {
+    ppfDemo.resize();
+    beadDemo.resize();
+    compareDemo.resize();
+  });
+
+  // Resize handling (debounced)
+  let resizeTimer = null;
+  window.addEventListener("resize", function () {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(function () {
+      ppfDemo.resize();
+      beadDemo.resize();
+      compareDemo.resize();
+    }, 150);
+  });
+
+  window.addEventListener("orientationchange", function () {
+    setTimeout(function () {
+      ppfDemo.resize();
+      beadDemo.resize();
+      compareDemo.resize();
+    }, 250);
+  });
+}
+
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", init);
+} else {
+  init();
+}
+</script>
+
+</body>
+</html>
